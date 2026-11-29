@@ -1,0 +1,9 @@
+{
+  "script": "latin",
+  "qwen_batch": 100,
+  "images": {
+    "Res/Loading/002-demo_hints_pc.png": {"known_text": true, "risks": ["small"]},
+    "Res/Loading/003-demo_pc.png": {"known_text": true, "risks": ["art", "small"]},
+    "Res/shell/000-book512.png": {"known_text": true, "risks": ["art"]}
+  }
+}

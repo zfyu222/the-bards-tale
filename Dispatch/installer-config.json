@@ -1,0 +1,198 @@
+{
+  "launch_mode": "original_exe",
+  "exe": "The Bard's Tale.exe",
+  "exe_sha256": "3a0f45217f234a9bdda42e1080292f7430852425a685b36f793551f239468749",
+  "steam_app_id": "41900",
+  "originals": [
+    {
+      "path": "Res/Levels/Do/vat/English.lang",
+      "sha256": "1632363053f86c55c9a35255a6767ae4b85c0b2d4c005d14df52037fe0e5cbb6"
+    },
+    {
+      "path": "Res/Levels/DT/vat/English.lang",
+      "sha256": "7470e72cf6548b8872a252134386850d2a32ff2980e06d86177fca68bfa0e9a3"
+    },
+    {
+      "path": "Res/Levels/Fi/vat/English.lang",
+      "sha256": "d7bd3567621d0ac0148303c174421ae97d3c07f61cc3c238b46ec51d3799fb30"
+    },
+    {
+      "path": "Res/Levels/FM/vat/English.lang",
+      "sha256": "d869e90e9ca9b6239242ad3bad0ca1f039bbcc7b546cc600b516cf881d14657e"
+    },
+    {
+      "path": "Res/Levels/FT/vat/English.lang",
+      "sha256": "c452ad1f3dbc7df7f379b11fd28ada4d50b9221e1933770bfc9798a0fc6edf35"
+    },
+    {
+      "path": "Res/Levels/Glob/vat/English.lang",
+      "sha256": "8abb70f094e975d37b119c4b40bfd12c18cad501048bf56ed4cc73fe0cd54150"
+    },
+    {
+      "path": "Res/Levels/Gr/vat/English.lang",
+      "sha256": "d5f96c33f5cd07e9ee5bcd833c325429b7bf1757afd4c6f58b4d61c12c129ca7"
+    },
+    {
+      "path": "Res/Levels/Ho/vat/English.lang",
+      "sha256": "0e31b1aea05e659b65857dd62cfc6732287819795c16e65ed623027dafe04db2"
+    },
+    {
+      "path": "Res/Levels/HP/vat/English.lang",
+      "sha256": "b468037654cb63c621edb94c0654206cecc9be6785c80f6a366f98cfe77ba38a"
+    },
+    {
+      "path": "Res/Levels/IT/vat/English.lang",
+      "sha256": "55cc4fbe2ab4d2467c62205e09720d2a0b545b453f2eed8aee8eb629acda4cb5"
+    },
+    {
+      "path": "Res/Levels/Ki/vat/English.lang",
+      "sha256": "bd9eb9552b59ec93dd3749957e8f125628954ebd9f2da6b8d6c35ba44a51296a"
+    },
+    {
+      "path": "Res/Levels/MP/vat/English.lang",
+      "sha256": "eab65bd21e74b49d3780dc13a0a6c4db0e94b4c911ccb016a3577f59e5378c13"
+    },
+    {
+      "path": "Res/Levels/MT/vat/English.lang",
+      "sha256": "50906c470ebac160d9359d8d68d78bac966e43d91ac40a2884b8837d76d8606e"
+    },
+    {
+      "path": "Res/Levels/Ne/vat/English.lang",
+      "sha256": "f96726c8345624471a0a67be7f567e9b21a80baec4429f72e63c50286c2c7780"
+    },
+    {
+      "path": "Res/Levels/R2/vat/English.lang",
+      "sha256": "00022e0cf71d69995535aae041d829e893ff2b02378a4d5fd0d97a3f9127eb17"
+    },
+    {
+      "path": "Res/Levels/RE/vat/English.lang",
+      "sha256": "86f7b1e45af9452c9e35948880e775cfb1ea70011b7fbeecb4c5879647e6013b"
+    },
+    {
+      "path": "Res/Levels/St/vat/English.lang",
+      "sha256": "ee654e719ed64b8bdec6af1917691fc28f0f4e40f0d751233cb3d5c93b6aefec"
+    },
+    {
+      "path": "Res/Levels/TM/vat/English.lang",
+      "sha256": "39ad9ca745225cdb00a54aacc311960ed07f537846e0cbd68314576143f93336"
+    },
+    {
+      "path": "Res/Levels/XM/vat/English.lang",
+      "sha256": "778cefef298ff40bc71c21456f8d2188c12b3c6d53e2c20c2dea9e933f5974de"
+    },
+    {
+      "path": "Res/font.lmp",
+      "sha256": "b601abc2706a147cb127a6acedb7abdcc8e96919a5a3fa1e446365a8e9631ecd"
+    },
+    {
+      "path": "Res/Loading.lmp",
+      "sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f"
+    },
+    {
+      "path": "Res/iidiskman.lmp",
+      "sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9"
+    }
+  ],
+  "legacy": [
+    {
+      "path": "Res/Levels/Do/vat/English.lang",
+      "sha256": "0bed51a2828c1fce152242897a12ed9d11a7b9ac51d5f015e59108e81b9beb9c"
+    },
+    {
+      "path": "Res/Levels/DT/vat/English.lang",
+      "sha256": "8f7ec761c1d3fa64ce038ac33dc59495c2ebdda097907aaf34ef6f80a9b8b715"
+    },
+    {
+      "path": "Res/Levels/Fi/vat/English.lang",
+      "sha256": "4847c7bba62e2bb4302adabb681f54bd96bb52327eddf5af5d58046e1c0512cf"
+    },
+    {
+      "path": "Res/Levels/FM/vat/English.lang",
+      "sha256": "5829ab17ff2af92dd214ee3f77d31aa80406208bed0cc163e76be154df1832bf"
+    },
+    {
+      "path": "Res/Levels/FT/vat/English.lang",
+      "sha256": "cbeac21d793ee4a0fec138e51e1d0086ea875b1479475467f8ef41cb8bc8f59b"
+    },
+    {
+      "path": "Res/Levels/Glob/vat/English.lang",
+      "sha256": "806a355013e0d4ed2f275643377e41db0997afe02ba34d02eb9116d38e7dd6df"
+    },
+    {
+      "path": "Res/Levels/Glob/vat/English.lang",
+      "sha256": "ef23b353b3726654a4bbdaf177d090b6f0fc154cdd9ac3d5072721d105cac7f4"
+    },
+    {
+      "path": "Res/Levels/Gr/vat/English.lang",
+      "sha256": "764cc33a94fc605a21e92e0bd54cac27318257446c39e433a729c25912031b7f"
+    },
+    {
+      "path": "Res/Levels/Ho/vat/English.lang",
+      "sha256": "edfdacbea777f8404ba3af6d8de7ddb85e1aa1fdf492c3da53b5e9856a1841be"
+    },
+    {
+      "path": "Res/Levels/HP/vat/English.lang",
+      "sha256": "93d716e5e16183471c40bc941c2d37c8c6dd692c1ae18dd1b6cdeefbc9e1afe5"
+    },
+    {
+      "path": "Res/Levels/IT/vat/English.lang",
+      "sha256": "c257f798f23c384d9c09c8f310c4d06bdf45c19386a838eeeecea826c1732a40"
+    },
+    {
+      "path": "Res/Levels/Ki/vat/English.lang",
+      "sha256": "98048e22f6396caa0c7d7021b43be51bc65490e886bcb0fa01ac79f87d87d90e"
+    },
+    {
+      "path": "Res/Levels/MP/vat/English.lang",
+      "sha256": "3daacc165b2dae698fae22f90a51a9fb099ee38a9796dea23b9f110b9727cc06"
+    },
+    {
+      "path": "Res/Levels/MT/vat/English.lang",
+      "sha256": "c1b67644606027636c80142f21d9b5fc7ba822824a9c4ddf1b38b6fe06a767fe"
+    },
+    {
+      "path": "Res/Levels/Ne/vat/English.lang",
+      "sha256": "a184a2b8b020b9efffe47bf1f73f44c42775adab42c396ad4b5e2039e4466083"
+    },
+    {
+      "path": "Res/Levels/R2/vat/English.lang",
+      "sha256": "5a253831be35ec8d7a44ddcd10adabe244bb0bf82aa4a6f356c2616a480992cf"
+    },
+    {
+      "path": "Res/Levels/RE/vat/English.lang",
+      "sha256": "714a5a1c6b7595797b5b5b1ce64e528f29197313e7bb45d94fd891764ff32cf1"
+    },
+    {
+      "path": "Res/Levels/St/vat/English.lang",
+      "sha256": "01d0f0370bd8eb57c959b44406ab6fb95c829b1c25b4ed2359b764ae96060f94"
+    },
+    {
+      "path": "Res/Levels/TM/vat/English.lang",
+      "sha256": "d571080b7cdc3e683df14fb2973be34c181bcbbcff3d1ee259429130c134eeaf"
+    },
+    {
+      "path": "Res/Levels/TM/vat/English.lang",
+      "sha256": "ffee4dc5eb20c50c1c0d85167b9487a6180e1125b9413675c7793e1321419717"
+    },
+    {
+      "path": "Res/Levels/XM/vat/English.lang",
+      "sha256": "84f80312f8e1bf8f324a7757bd1030bff802303abbcad60da9a2c8e301fb895a"
+    },
+    {
+      "path": "Res/font.lmp",
+      "sha256": "880c659bed4a0ee1057256bde574cc3e54a281e6a62b855e8b55b6940640efef"
+    },
+    {
+      "path": "Res/Loading.lmp",
+      "sha256": "618e2034e30537cac38d4529baa501daba40609bd7c9a6b7c9295a97831784fa"
+    },
+    {
+      "path": "Res/Loading.lmp",
+      "sha256": "b368e55d9d852451f7d8af034d43cdefc7ac09cc93951af51d1b9dadb51cbd75"
+    },
+    {
+      "path": "Res/iidiskman.lmp",
+      "sha256": "b54cf31f197fd9efd67bacdeed372737d6f2e1151a223a927d73e57553dd6312"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "build": "7828788",
+  "files": [
+    {
+      "path": "Res/Levels/Do/vat/English.lang",
+      "archive_path": "汉化文件/Res/Levels/Do/vat/English.lang",
+      "sha256": "0bed51a2828c1fce152242897a12ed9d11a7b9ac51d5f015e59108e81b9beb9c",
+      "size": 29044
+    },
+    {
+      "path": "Res/Levels/DT/vat/English.lang",
+      "archive_path": "汉化文件/Res/Levels/DT/vat/English.lang",
+      "sha256": "8f7ec761c1d3fa64ce038ac33dc59495c2ebdda097907aaf34ef6f80a9b8b715",
+      "size": 12522
+    },
+    {
+      "path": "Res/Levels/Fi/vat/English.lang",
+      "archive_path": "汉化文件/Res/Levels/Fi/vat/English.lang",
+      "sha256": "4847c7bba62e2bb4302adabb681f54bd96bb52327eddf5af5d58046e1c0512cf",
+      "size": 12054
+    },
+    {
+      "path": "Res/Levels/FM/vat/English.lang",
+      "archive_path": "汉化文件/Res/Levels/FM/vat/English.lang",
+      "sha256": "5829ab17ff2af92dd214ee3f77d31aa80406208bed0cc163e76be154df1832bf",
+      "size": 12662
+    },
+    {
+      "path": "Res/Levels/FT/vat/English.lang",
+      "archive_path": "汉化文件/Res/Levels/FT/vat/English.lang",
+      "sha256": "cbeac21d793ee4a0fec138e51e1d0086ea875b1479475467f8ef41cb8bc8f59b",
+      "size": 2144
+    },
+    {
+      "path": "Res/Levels/Glob/vat/English.lang",
+      "archive_path": "汉化文件/Res/Levels/Glob/vat/English.lang",
+      "sha256": "ef23b353b3726654a4bbdaf177d090b6f0fc154cdd9ac3d5072721d105cac7f4",
+      "size": 66336
+    },
+    {
+      "path": "Res/Levels/Gr/vat/English.lang",
+      "archive_path": "汉化文件/Res/Levels/Gr/vat/English.lang",
+      "sha256": "764cc33a94fc605a21e92e0bd54cac27318257446c39e433a729c25912031b7f",
+      "size": 9478
+    },
+    {
+      "path": "Res/Levels/Ho/vat/English.lang",
+      "archive_path": "汉化文件/Res/Levels/Ho/vat/English.lang",
+      "sha256": "edfdacbea777f8404ba3af6d8de7ddb85e1aa1fdf492c3da53b5e9856a1841be",
+      "size": 34766
+    },
+    {
+      "path": "Res/Levels/HP/vat/English.lang",
+      "archive_path": "汉化文件/Res/Levels/HP/vat/English.lang",
+      "sha256": "93d716e5e16183471c40bc941c2d37c8c6dd692c1ae18dd1b6cdeefbc9e1afe5",
+      "size": 4624
+    },
+    {
+      "path": "Res/Levels/IT/vat/English.lang",
+      "archive_path": "汉化文件/Res/Levels/IT/vat/English.lang",
+      "sha256": "c257f798f23c384d9c09c8f310c4d06bdf45c19386a838eeeecea826c1732a40",
+      "size": 2126
+    },
+    {
+      "path": "Res/Levels/Ki/vat/English.lang",
+      "archive_path": "汉化文件/Res/Levels/Ki/vat/English.lang",
+      "sha256": "98048e22f6396caa0c7d7021b43be51bc65490e886bcb0fa01ac79f87d87d90e",
+      "size": 33810
+    },
+    {
+      "path": "Res/Levels/MP/vat/English.lang",
+      "archive_path": "汉化文件/Res/Levels/MP/vat/English.lang",
+      "sha256": "3daacc165b2dae698fae22f90a51a9fb099ee38a9796dea23b9f110b9727cc06",
+      "size": 13384
+    },
+    {
+      "path": "Res/Levels/MT/vat/English.lang",
+      "archive_path": "汉化文件/Res/Levels/MT/vat/English.lang",
+      "sha256": "c1b67644606027636c80142f21d9b5fc7ba822824a9c4ddf1b38b6fe06a767fe",
+      "size": 6688
+    },
+    {
+      "path": "Res/Levels/Ne/vat/English.lang",
+      "archive_path": "汉化文件/Res/Levels/Ne/vat/English.lang",
+      "sha256": "a184a2b8b020b9efffe47bf1f73f44c42775adab42c396ad4b5e2039e4466083",
+      "size": 10958
+    },
+    {
+      "path": "Res/Levels/R2/vat/English.lang",
+      "archive_path": "汉化文件/Res/Levels/R2/vat/English.lang",
+      "sha256": "5a253831be35ec8d7a44ddcd10adabe244bb0bf82aa4a6f356c2616a480992cf",
+      "size": 1844
+    },
+    {
+      "path": "Res/Levels/RE/vat/English.lang",
+      "archive_path": "汉化文件/Res/Levels/RE/vat/English.lang",
+      "sha256": "714a5a1c6b7595797b5b5b1ce64e528f29197313e7bb45d94fd891764ff32cf1",
+      "size": 1610
+    },
+    {
+      "path": "Res/Levels/St/vat/English.lang",
+      "archive_path": "汉化文件/Res/Levels/St/vat/English.lang",
+      "sha256": "01d0f0370bd8eb57c959b44406ab6fb95c829b1c25b4ed2359b764ae96060f94",
+      "size": 11866
+    },
+    {
+      "path": "Res/Levels/TM/vat/English.lang",
+      "archive_path": "汉化文件/Res/Levels/TM/vat/English.lang",
+      "sha256": "d571080b7cdc3e683df14fb2973be34c181bcbbcff3d1ee259429130c134eeaf",
+      "size": 17400
+    },
+    {
+      "path": "Res/Levels/XM/vat/English.lang",
+      "archive_path": "汉化文件/Res/Levels/XM/vat/English.lang",
+      "sha256": "84f80312f8e1bf8f324a7757bd1030bff802303abbcad60da9a2c8e301fb895a",
+      "size": 268
+    },
+    {
+      "path": "Res/font.lmp",
+      "archive_path": "汉化文件/Res/font.lmp",
+      "sha256": "880c659bed4a0ee1057256bde574cc3e54a281e6a62b855e8b55b6940640efef",
+      "size": 5967992
+    },
+    {
+      "path": "Res/Loading.lmp",
+      "archive_path": "汉化文件/Res/Loading.lmp",
+      "sha256": "b368e55d9d852451f7d8af034d43cdefc7ac09cc93951af51d1b9dadb51cbd75",
+      "size": 12375096
+    },
+    {
+      "path": "Res/iidiskman.lmp",
+      "archive_path": "汉化文件/Res/iidiskman.lmp",
+      "sha256": "b54cf31f197fd9efd67bacdeed372737d6f2e1151a223a927d73e57553dd6312",
+      "size": 1005368
+    }
+  ]
+}

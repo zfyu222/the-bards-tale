@@ -1,0 +1,2935 @@
+{
+  "schema": 2,
+  "csv_sha256": "2379d7c1e9c405c42a99ccce89e42cfbeb30c89941b16f21f423045eab9e9219",
+  "records": 55,
+  "regions": [
+    {
+      "csv_row": 1,
+      "image_id": "1756bb60fa54c31cbbd560563d65faa5f60df9a344a2fb5ca74c51d322dcb822",
+      "region_id": "confirmed-1756bb60fa54c31c-0",
+      "box": [
+        3.072,
+        321.408,
+        23.552,
+        349.44
+      ],
+      "sources": [
+        {
+          "path": "Res/hud/024-icons_set2.png",
+          "file_sha256": "49442a6b5b2e9bedaf130084e22e1483ab5faaea4ef8fd44b0e528a184d36971",
+          "image_id": "1756bb60fa54c31cbbd560563d65faa5f60df9a344a2fb5ca74c51d322dcb822",
+          "width": 256,
+          "height": 384,
+          "provenance": {
+            "asset": "Res/hud.lmp",
+            "texture_name": "icons_set2.tex",
+            "member_index": 24,
+            "byte_offset": 600576,
+            "size": 99384,
+            "archive_sha256": "11b1c71875bc8fb90a9441c394d2dca71d0ceda9b7769ff523b5115ea9935ae6",
+            "member_sha256": "64453d2ab09e7022095fb5aa5ec2c33d7fafbbcb5826166fef24c2d5d84a7eb9"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\1.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "1756bb60fa54c31cbbd560563d65faa5f60df9a344a2fb5ca74c51d322dcb822",
+      "region_id": "confirmed-1756bb60fa54c31c-1",
+      "box": [
+        34.304,
+        321.408,
+        58.624,
+        349.44
+      ],
+      "sources": [
+        {
+          "path": "Res/hud/024-icons_set2.png",
+          "file_sha256": "49442a6b5b2e9bedaf130084e22e1483ab5faaea4ef8fd44b0e528a184d36971",
+          "image_id": "1756bb60fa54c31cbbd560563d65faa5f60df9a344a2fb5ca74c51d322dcb822",
+          "width": 256,
+          "height": 384,
+          "provenance": {
+            "asset": "Res/hud.lmp",
+            "texture_name": "icons_set2.tex",
+            "member_index": 24,
+            "byte_offset": 600576,
+            "size": 99384,
+            "archive_sha256": "11b1c71875bc8fb90a9441c394d2dca71d0ceda9b7769ff523b5115ea9935ae6",
+            "member_sha256": "64453d2ab09e7022095fb5aa5ec2c33d7fafbbcb5826166fef24c2d5d84a7eb9"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\1.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "1756bb60fa54c31cbbd560563d65faa5f60df9a344a2fb5ca74c51d322dcb822",
+      "region_id": "confirmed-1756bb60fa54c31c-2",
+      "box": [
+        3.072,
+        353.28,
+        23.552,
+        380.16
+      ],
+      "sources": [
+        {
+          "path": "Res/hud/024-icons_set2.png",
+          "file_sha256": "49442a6b5b2e9bedaf130084e22e1483ab5faaea4ef8fd44b0e528a184d36971",
+          "image_id": "1756bb60fa54c31cbbd560563d65faa5f60df9a344a2fb5ca74c51d322dcb822",
+          "width": 256,
+          "height": 384,
+          "provenance": {
+            "asset": "Res/hud.lmp",
+            "texture_name": "icons_set2.tex",
+            "member_index": 24,
+            "byte_offset": 600576,
+            "size": 99384,
+            "archive_sha256": "11b1c71875bc8fb90a9441c394d2dca71d0ceda9b7769ff523b5115ea9935ae6",
+            "member_sha256": "64453d2ab09e7022095fb5aa5ec2c33d7fafbbcb5826166fef24c2d5d84a7eb9"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\1.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 4,
+      "image_id": "1756bb60fa54c31cbbd560563d65faa5f60df9a344a2fb5ca74c51d322dcb822",
+      "region_id": "confirmed-1756bb60fa54c31c-3",
+      "box": [
+        34.304,
+        353.28,
+        58.624,
+        380.16
+      ],
+      "sources": [
+        {
+          "path": "Res/hud/024-icons_set2.png",
+          "file_sha256": "49442a6b5b2e9bedaf130084e22e1483ab5faaea4ef8fd44b0e528a184d36971",
+          "image_id": "1756bb60fa54c31cbbd560563d65faa5f60df9a344a2fb5ca74c51d322dcb822",
+          "width": 256,
+          "height": 384,
+          "provenance": {
+            "asset": "Res/hud.lmp",
+            "texture_name": "icons_set2.tex",
+            "member_index": 24,
+            "byte_offset": 600576,
+            "size": 99384,
+            "archive_sha256": "11b1c71875bc8fb90a9441c394d2dca71d0ceda9b7769ff523b5115ea9935ae6",
+            "member_sha256": "64453d2ab09e7022095fb5aa5ec2c33d7fafbbcb5826166fef24c2d5d84a7eb9"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\1.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 5,
+      "image_id": "26a71e72a0f1f2e44effac94d47ca0441a0769ac1a1d2e66bb2a42ac8bb39da1",
+      "region_id": "confirmed-26a71e72a0f1f2e4-0",
+      "box": [
+        92.16,
+        86.784,
+        101.632,
+        103.68
+      ],
+      "sources": [
+        {
+          "path": "Res/hud/025-icons_set3.png",
+          "file_sha256": "9d3aa2a38205fbbb926d3b619b08afaf20a9abdb07c084e016b17fa99df88eaa",
+          "image_id": "26a71e72a0f1f2e44effac94d47ca0441a0769ac1a1d2e66bb2a42ac8bb39da1",
+          "width": 256,
+          "height": 384,
+          "provenance": {
+            "asset": "Res/hud.lmp",
+            "texture_name": "icons_set3.tex",
+            "member_index": 25,
+            "byte_offset": 700032,
+            "size": 99384,
+            "archive_sha256": "11b1c71875bc8fb90a9441c394d2dca71d0ceda9b7769ff523b5115ea9935ae6",
+            "member_sha256": "4f70830f2a67b3ffd7e93322dca9f495f4be40c60b8647c47eb5c18e4feed0bc"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\3.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "26a71e72a0f1f2e44effac94d47ca0441a0769ac1a1d2e66bb2a42ac8bb39da1",
+      "region_id": "confirmed-26a71e72a0f1f2e4-1",
+      "box": [
+        147.712,
+        86.784,
+        166.4,
+        103.68
+      ],
+      "sources": [
+        {
+          "path": "Res/hud/025-icons_set3.png",
+          "file_sha256": "9d3aa2a38205fbbb926d3b619b08afaf20a9abdb07c084e016b17fa99df88eaa",
+          "image_id": "26a71e72a0f1f2e44effac94d47ca0441a0769ac1a1d2e66bb2a42ac8bb39da1",
+          "width": 256,
+          "height": 384,
+          "provenance": {
+            "asset": "Res/hud.lmp",
+            "texture_name": "icons_set3.tex",
+            "member_index": 25,
+            "byte_offset": 700032,
+            "size": 99384,
+            "archive_sha256": "11b1c71875bc8fb90a9441c394d2dca71d0ceda9b7769ff523b5115ea9935ae6",
+            "member_sha256": "4f70830f2a67b3ffd7e93322dca9f495f4be40c60b8647c47eb5c18e4feed0bc"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\3.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "26a71e72a0f1f2e44effac94d47ca0441a0769ac1a1d2e66bb2a42ac8bb39da1",
+      "region_id": "confirmed-26a71e72a0f1f2e4-2",
+      "box": [
+        209.92,
+        86.784,
+        241.152,
+        103.68
+      ],
+      "sources": [
+        {
+          "path": "Res/hud/025-icons_set3.png",
+          "file_sha256": "9d3aa2a38205fbbb926d3b619b08afaf20a9abdb07c084e016b17fa99df88eaa",
+          "image_id": "26a71e72a0f1f2e44effac94d47ca0441a0769ac1a1d2e66bb2a42ac8bb39da1",
+          "width": 256,
+          "height": 384,
+          "provenance": {
+            "asset": "Res/hud.lmp",
+            "texture_name": "icons_set3.tex",
+            "member_index": 25,
+            "byte_offset": 700032,
+            "size": 99384,
+            "archive_sha256": "11b1c71875bc8fb90a9441c394d2dca71d0ceda9b7769ff523b5115ea9935ae6",
+            "member_sha256": "4f70830f2a67b3ffd7e93322dca9f495f4be40c60b8647c47eb5c18e4feed0bc"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\3.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 8,
+      "image_id": "26a71e72a0f1f2e44effac94d47ca0441a0769ac1a1d2e66bb2a42ac8bb39da1",
+      "region_id": "confirmed-26a71e72a0f1f2e4-3",
+      "box": [
+        12.544,
+        62.592,
+        49.408,
+        124.032
+      ],
+      "sources": [
+        {
+          "path": "Res/hud/025-icons_set3.png",
+          "file_sha256": "9d3aa2a38205fbbb926d3b619b08afaf20a9abdb07c084e016b17fa99df88eaa",
+          "image_id": "26a71e72a0f1f2e44effac94d47ca0441a0769ac1a1d2e66bb2a42ac8bb39da1",
+          "width": 256,
+          "height": 384,
+          "provenance": {
+            "asset": "Res/hud.lmp",
+            "texture_name": "icons_set3.tex",
+            "member_index": 25,
+            "byte_offset": 700032,
+            "size": 99384,
+            "archive_sha256": "11b1c71875bc8fb90a9441c394d2dca71d0ceda9b7769ff523b5115ea9935ae6",
+            "member_sha256": "4f70830f2a67b3ffd7e93322dca9f495f4be40c60b8647c47eb5c18e4feed0bc"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\3.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 8,
+      "image_id": "26a71e72a0f1f2e44effac94d47ca0441a0769ac1a1d2e66bb2a42ac8bb39da1",
+      "region_id": "confirmed-26a71e72a0f1f2e4-4",
+      "box": [
+        211.968,
+        9.6,
+        241.408,
+        51.84
+      ],
+      "sources": [
+        {
+          "path": "Res/hud/025-icons_set3.png",
+          "file_sha256": "9d3aa2a38205fbbb926d3b619b08afaf20a9abdb07c084e016b17fa99df88eaa",
+          "image_id": "26a71e72a0f1f2e44effac94d47ca0441a0769ac1a1d2e66bb2a42ac8bb39da1",
+          "width": 256,
+          "height": 384,
+          "provenance": {
+            "asset": "Res/hud.lmp",
+            "texture_name": "icons_set3.tex",
+            "member_index": 25,
+            "byte_offset": 700032,
+            "size": 99384,
+            "archive_sha256": "11b1c71875bc8fb90a9441c394d2dca71d0ceda9b7769ff523b5115ea9935ae6",
+            "member_sha256": "4f70830f2a67b3ffd7e93322dca9f495f4be40c60b8647c47eb5c18e4feed0bc"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\3.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 9,
+      "image_id": "26a71e72a0f1f2e44effac94d47ca0441a0769ac1a1d2e66bb2a42ac8bb39da1",
+      "region_id": "confirmed-26a71e72a0f1f2e4-5",
+      "box": [
+        15.104,
+        148.224,
+        52.48,
+        174.336
+      ],
+      "sources": [
+        {
+          "path": "Res/hud/025-icons_set3.png",
+          "file_sha256": "9d3aa2a38205fbbb926d3b619b08afaf20a9abdb07c084e016b17fa99df88eaa",
+          "image_id": "26a71e72a0f1f2e44effac94d47ca0441a0769ac1a1d2e66bb2a42ac8bb39da1",
+          "width": 256,
+          "height": 384,
+          "provenance": {
+            "asset": "Res/hud.lmp",
+            "texture_name": "icons_set3.tex",
+            "member_index": 25,
+            "byte_offset": 700032,
+            "size": 99384,
+            "archive_sha256": "11b1c71875bc8fb90a9441c394d2dca71d0ceda9b7769ff523b5115ea9935ae6",
+            "member_sha256": "4f70830f2a67b3ffd7e93322dca9f495f4be40c60b8647c47eb5c18e4feed0bc"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\3.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "26a71e72a0f1f2e44effac94d47ca0441a0769ac1a1d2e66bb2a42ac8bb39da1",
+      "region_id": "confirmed-26a71e72a0f1f2e4-6",
+      "box": [
+        207.36,
+        207.36,
+        234.496,
+        238.08
+      ],
+      "sources": [
+        {
+          "path": "Res/hud/025-icons_set3.png",
+          "file_sha256": "9d3aa2a38205fbbb926d3b619b08afaf20a9abdb07c084e016b17fa99df88eaa",
+          "image_id": "26a71e72a0f1f2e44effac94d47ca0441a0769ac1a1d2e66bb2a42ac8bb39da1",
+          "width": 256,
+          "height": 384,
+          "provenance": {
+            "asset": "Res/hud.lmp",
+            "texture_name": "icons_set3.tex",
+            "member_index": 25,
+            "byte_offset": 700032,
+            "size": 99384,
+            "archive_sha256": "11b1c71875bc8fb90a9441c394d2dca71d0ceda9b7769ff523b5115ea9935ae6",
+            "member_sha256": "4f70830f2a67b3ffd7e93322dca9f495f4be40c60b8647c47eb5c18e4feed0bc"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\3.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "e25527a3be8d31d6e7173260ac4fe3b4b78cd12a8ef52f64921466dc28acfc05",
+      "region_id": "confirmed-e25527a3be8d31d6-0",
+      "box": [
+        2.56,
+        324.096,
+        28.16,
+        349.824
+      ],
+      "sources": [
+        {
+          "path": "Res/hud/026-icons_set5.png",
+          "file_sha256": "b2c1c3c040a71621ab69c8df3dc638ddedabfa3e3bbc76427b546ee277909664",
+          "image_id": "e25527a3be8d31d6e7173260ac4fe3b4b78cd12a8ef52f64921466dc28acfc05",
+          "width": 256,
+          "height": 384,
+          "provenance": {
+            "asset": "Res/hud.lmp",
+            "texture_name": "icons_set5.tex",
+            "member_index": 26,
+            "byte_offset": 799488,
+            "size": 99384,
+            "archive_sha256": "11b1c71875bc8fb90a9441c394d2dca71d0ceda9b7769ff523b5115ea9935ae6",
+            "member_sha256": "76333491bdf36c4e282d73daec6d19298774973d5592b77378c692b8659b6878"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\5.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "e25527a3be8d31d6e7173260ac4fe3b4b78cd12a8ef52f64921466dc28acfc05",
+      "region_id": "confirmed-e25527a3be8d31d6-1",
+      "box": [
+        36.608,
+        324.096,
+        62.464,
+        349.824
+      ],
+      "sources": [
+        {
+          "path": "Res/hud/026-icons_set5.png",
+          "file_sha256": "b2c1c3c040a71621ab69c8df3dc638ddedabfa3e3bbc76427b546ee277909664",
+          "image_id": "e25527a3be8d31d6e7173260ac4fe3b4b78cd12a8ef52f64921466dc28acfc05",
+          "width": 256,
+          "height": 384,
+          "provenance": {
+            "asset": "Res/hud.lmp",
+            "texture_name": "icons_set5.tex",
+            "member_index": 26,
+            "byte_offset": 799488,
+            "size": 99384,
+            "archive_sha256": "11b1c71875bc8fb90a9441c394d2dca71d0ceda9b7769ff523b5115ea9935ae6",
+            "member_sha256": "76333491bdf36c4e282d73daec6d19298774973d5592b77378c692b8659b6878"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\5.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 13,
+      "image_id": "e25527a3be8d31d6e7173260ac4fe3b4b78cd12a8ef52f64921466dc28acfc05",
+      "region_id": "confirmed-e25527a3be8d31d6-2",
+      "box": [
+        2.56,
+        353.28,
+        28.16,
+        381.696
+      ],
+      "sources": [
+        {
+          "path": "Res/hud/026-icons_set5.png",
+          "file_sha256": "b2c1c3c040a71621ab69c8df3dc638ddedabfa3e3bbc76427b546ee277909664",
+          "image_id": "e25527a3be8d31d6e7173260ac4fe3b4b78cd12a8ef52f64921466dc28acfc05",
+          "width": 256,
+          "height": 384,
+          "provenance": {
+            "asset": "Res/hud.lmp",
+            "texture_name": "icons_set5.tex",
+            "member_index": 26,
+            "byte_offset": 799488,
+            "size": 99384,
+            "archive_sha256": "11b1c71875bc8fb90a9441c394d2dca71d0ceda9b7769ff523b5115ea9935ae6",
+            "member_sha256": "76333491bdf36c4e282d73daec6d19298774973d5592b77378c692b8659b6878"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\5.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 14,
+      "image_id": "e25527a3be8d31d6e7173260ac4fe3b4b78cd12a8ef52f64921466dc28acfc05",
+      "region_id": "confirmed-e25527a3be8d31d6-3",
+      "box": [
+        36.608,
+        353.28,
+        62.464,
+        381.696
+      ],
+      "sources": [
+        {
+          "path": "Res/hud/026-icons_set5.png",
+          "file_sha256": "b2c1c3c040a71621ab69c8df3dc638ddedabfa3e3bbc76427b546ee277909664",
+          "image_id": "e25527a3be8d31d6e7173260ac4fe3b4b78cd12a8ef52f64921466dc28acfc05",
+          "width": 256,
+          "height": 384,
+          "provenance": {
+            "asset": "Res/hud.lmp",
+            "texture_name": "icons_set5.tex",
+            "member_index": 26,
+            "byte_offset": 799488,
+            "size": 99384,
+            "archive_sha256": "11b1c71875bc8fb90a9441c394d2dca71d0ceda9b7769ff523b5115ea9935ae6",
+            "member_sha256": "76333491bdf36c4e282d73daec6d19298774973d5592b77378c692b8659b6878"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\5.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "789656b3e3a74d6c284819f4b6fe655dfe9abb9b8f3627ac20c7cd678a8eb5d8",
+      "region_id": "confirmed-789656b3e3a74d6c-0",
+      "box": [
+        29.44,
+        164.035,
+        225.792,
+        193.98
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/000-bt1_char.png",
+          "file_sha256": "d03c123792d38796e73d3846755f475ea26c19f9b2472bf481e6b8abd32d2e1f",
+          "image_id": "789656b3e3a74d6c284819f4b6fe655dfe9abb9b8f3627ac20c7cd678a8eb5d8",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt1_char.tex",
+            "member_index": 0,
+            "byte_offset": 896,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "0fd0e4bd2fa48f9bcb20c04c837817798f2539590a62cba73cc57c2114002e35"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\14.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "789656b3e3a74d6c284819f4b6fe655dfe9abb9b8f3627ac20c7cd678a8eb5d8",
+      "region_id": "confirmed-789656b3e3a74d6c-1",
+      "box": [
+        153.856,
+        211.205,
+        190.464,
+        256.785
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/000-bt1_char.png",
+          "file_sha256": "d03c123792d38796e73d3846755f475ea26c19f9b2472bf481e6b8abd32d2e1f",
+          "image_id": "789656b3e3a74d6c284819f4b6fe655dfe9abb9b8f3627ac20c7cd678a8eb5d8",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt1_char.tex",
+            "member_index": 0,
+            "byte_offset": 896,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "0fd0e4bd2fa48f9bcb20c04c837817798f2539590a62cba73cc57c2114002e35"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\14.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "a9fb8e91ac208da84ff6c2e0b78e9dbafdb185954cf7760881cf1eec39b38850",
+      "region_id": "confirmed-a9fb8e91ac208da8-0",
+      "box": [
+        29.44,
+        164.035,
+        225.792,
+        193.98
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/001-bt1_game.png",
+          "file_sha256": "bb2cafc8f889d0a7f38862e2020b1095eb8058283cb41e7b82e8711a32fd76db",
+          "image_id": "a9fb8e91ac208da84ff6c2e0b78e9dbafdb185954cf7760881cf1eec39b38850",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt1_game.tex",
+            "member_index": 1,
+            "byte_offset": 69888,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "193d77e40c3787083c3e741392e02b3b05302d96788fbdacd0e5c39ef5979e99"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\18.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "a9fb8e91ac208da84ff6c2e0b78e9dbafdb185954cf7760881cf1eec39b38850",
+      "region_id": "confirmed-a9fb8e91ac208da8-1",
+      "box": [
+        153.856,
+        211.205,
+        190.464,
+        256.785
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/001-bt1_game.png",
+          "file_sha256": "bb2cafc8f889d0a7f38862e2020b1095eb8058283cb41e7b82e8711a32fd76db",
+          "image_id": "a9fb8e91ac208da84ff6c2e0b78e9dbafdb185954cf7760881cf1eec39b38850",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt1_game.tex",
+            "member_index": 1,
+            "byte_offset": 69888,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "193d77e40c3787083c3e741392e02b3b05302d96788fbdacd0e5c39ef5979e99"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\18.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 18,
+      "image_id": "0a055342a443fd28bf6880964031489b5498f03d45853e04bef72357490048b5",
+      "region_id": "confirmed-0a055342a443fd28-0",
+      "box": [
+        25.6,
+        6.89,
+        227.84,
+        39.75
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/002-bt2_char.png",
+          "file_sha256": "fe913271a863bfea9422d1d619e364ea6eb113b0e999e33d9d6e557387ffe159",
+          "image_id": "0a055342a443fd28bf6880964031489b5498f03d45853e04bef72357490048b5",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt2_char.tex",
+            "member_index": 2,
+            "byte_offset": 138880,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "0ba297a49c7cc3488f756b33b3edcfda6e58409048b9f4742ac3328418eedbb0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\11.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "0a055342a443fd28bf6880964031489b5498f03d45853e04bef72357490048b5",
+      "region_id": "confirmed-0a055342a443fd28-1",
+      "box": [
+        29.44,
+        164.035,
+        225.792,
+        193.98
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/002-bt2_char.png",
+          "file_sha256": "fe913271a863bfea9422d1d619e364ea6eb113b0e999e33d9d6e557387ffe159",
+          "image_id": "0a055342a443fd28bf6880964031489b5498f03d45853e04bef72357490048b5",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt2_char.tex",
+            "member_index": 2,
+            "byte_offset": 138880,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "0ba297a49c7cc3488f756b33b3edcfda6e58409048b9f4742ac3328418eedbb0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\11.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "0a055342a443fd28bf6880964031489b5498f03d45853e04bef72357490048b5",
+      "region_id": "confirmed-0a055342a443fd28-2",
+      "box": [
+        153.856,
+        211.205,
+        190.464,
+        256.785
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/002-bt2_char.png",
+          "file_sha256": "fe913271a863bfea9422d1d619e364ea6eb113b0e999e33d9d6e557387ffe159",
+          "image_id": "0a055342a443fd28bf6880964031489b5498f03d45853e04bef72357490048b5",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt2_char.tex",
+            "member_index": 2,
+            "byte_offset": 138880,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "0ba297a49c7cc3488f756b33b3edcfda6e58409048b9f4742ac3328418eedbb0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\11.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 18,
+      "image_id": "f0bedbabed58bc5c4c8bd1a3cc2128557084e86b52144966507eb3fff2849020",
+      "region_id": "confirmed-f0bedbabed58bc5c-0",
+      "box": [
+        25.6,
+        6.89,
+        227.84,
+        39.75
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/003-bt2_game.png",
+          "file_sha256": "e3f6e599bd0bba1bf8592d01d0cc976afefefe731a09069be7d09a1befe00d8f",
+          "image_id": "f0bedbabed58bc5c4c8bd1a3cc2128557084e86b52144966507eb3fff2849020",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt2_game.tex",
+            "member_index": 3,
+            "byte_offset": 207872,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "65d53fce131eb6c79820d23f76465cf6a8d0b4b67846dfa99d1db4832b2af6a4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\7.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "f0bedbabed58bc5c4c8bd1a3cc2128557084e86b52144966507eb3fff2849020",
+      "region_id": "confirmed-f0bedbabed58bc5c-1",
+      "box": [
+        29.44,
+        164.035,
+        225.792,
+        193.98
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/003-bt2_game.png",
+          "file_sha256": "e3f6e599bd0bba1bf8592d01d0cc976afefefe731a09069be7d09a1befe00d8f",
+          "image_id": "f0bedbabed58bc5c4c8bd1a3cc2128557084e86b52144966507eb3fff2849020",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt2_game.tex",
+            "member_index": 3,
+            "byte_offset": 207872,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "65d53fce131eb6c79820d23f76465cf6a8d0b4b67846dfa99d1db4832b2af6a4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\7.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "f0bedbabed58bc5c4c8bd1a3cc2128557084e86b52144966507eb3fff2849020",
+      "region_id": "confirmed-f0bedbabed58bc5c-2",
+      "box": [
+        153.856,
+        211.205,
+        190.464,
+        256.785
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/003-bt2_game.png",
+          "file_sha256": "e3f6e599bd0bba1bf8592d01d0cc976afefefe731a09069be7d09a1befe00d8f",
+          "image_id": "f0bedbabed58bc5c4c8bd1a3cc2128557084e86b52144966507eb3fff2849020",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt2_game.tex",
+            "member_index": 3,
+            "byte_offset": 207872,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "65d53fce131eb6c79820d23f76465cf6a8d0b4b67846dfa99d1db4832b2af6a4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\7.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 19,
+      "image_id": "cff4c7dbce7d5c7d22b6844093316f2562f0e58509309cc72b3e6a2c45e6a6a5",
+      "region_id": "confirmed-cff4c7dbce7d5c7d-0",
+      "box": [
+        43.52,
+        5.565,
+        209.92,
+        23.055
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/004-bt3_char.png",
+          "file_sha256": "c22639895b2b7edc8a932d4d942b99e4c6fc810fad19e7872114df0b66452243",
+          "image_id": "cff4c7dbce7d5c7d22b6844093316f2562f0e58509309cc72b3e6a2c45e6a6a5",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt3_char.tex",
+            "member_index": 4,
+            "byte_offset": 276864,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "6d8022625656fa37ae2f5bc473c7d995619c925124d7534fadfd99a9bca853c3"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\2.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "cff4c7dbce7d5c7d22b6844093316f2562f0e58509309cc72b3e6a2c45e6a6a5",
+      "region_id": "confirmed-cff4c7dbce7d5c7d-1",
+      "box": [
+        23.04,
+        27.56,
+        234.24,
+        81.355
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/004-bt3_char.png",
+          "file_sha256": "c22639895b2b7edc8a932d4d942b99e4c6fc810fad19e7872114df0b66452243",
+          "image_id": "cff4c7dbce7d5c7d22b6844093316f2562f0e58509309cc72b3e6a2c45e6a6a5",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt3_char.tex",
+            "member_index": 4,
+            "byte_offset": 276864,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "6d8022625656fa37ae2f5bc473c7d995619c925124d7534fadfd99a9bca853c3"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\2.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "cff4c7dbce7d5c7d22b6844093316f2562f0e58509309cc72b3e6a2c45e6a6a5",
+      "region_id": "confirmed-cff4c7dbce7d5c7d-2",
+      "box": [
+        29.44,
+        164.035,
+        225.792,
+        193.98
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/004-bt3_char.png",
+          "file_sha256": "c22639895b2b7edc8a932d4d942b99e4c6fc810fad19e7872114df0b66452243",
+          "image_id": "cff4c7dbce7d5c7d22b6844093316f2562f0e58509309cc72b3e6a2c45e6a6a5",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt3_char.tex",
+            "member_index": 4,
+            "byte_offset": 276864,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "6d8022625656fa37ae2f5bc473c7d995619c925124d7534fadfd99a9bca853c3"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\2.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "cff4c7dbce7d5c7d22b6844093316f2562f0e58509309cc72b3e6a2c45e6a6a5",
+      "region_id": "confirmed-cff4c7dbce7d5c7d-3",
+      "box": [
+        153.856,
+        211.205,
+        190.464,
+        256.785
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/004-bt3_char.png",
+          "file_sha256": "c22639895b2b7edc8a932d4d942b99e4c6fc810fad19e7872114df0b66452243",
+          "image_id": "cff4c7dbce7d5c7d22b6844093316f2562f0e58509309cc72b3e6a2c45e6a6a5",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt3_char.tex",
+            "member_index": 4,
+            "byte_offset": 276864,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "6d8022625656fa37ae2f5bc473c7d995619c925124d7534fadfd99a9bca853c3"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\2.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 19,
+      "image_id": "2a469f26e931382cb5c4f7ddc7e62c5ef3ddbe137d0259d711e1071bdc03c91d",
+      "region_id": "confirmed-2a469f26e931382c-0",
+      "box": [
+        43.52,
+        5.565,
+        209.92,
+        23.055
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/005-bt3_dungeonA.png",
+          "file_sha256": "9ea51ec9ea149d1cdf749defb291f5592c3489b316618d72a56856458c3cf0cd",
+          "image_id": "2a469f26e931382cb5c4f7ddc7e62c5ef3ddbe137d0259d711e1071bdc03c91d",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt3_dungeonA.tex",
+            "member_index": 5,
+            "byte_offset": 345856,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "e3a179015ffe121654c78a1d12008f5b263fc0745c9fa7e9f55279038429691e"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\4.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "2a469f26e931382cb5c4f7ddc7e62c5ef3ddbe137d0259d711e1071bdc03c91d",
+      "region_id": "confirmed-2a469f26e931382c-1",
+      "box": [
+        23.04,
+        27.56,
+        234.24,
+        81.355
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/005-bt3_dungeonA.png",
+          "file_sha256": "9ea51ec9ea149d1cdf749defb291f5592c3489b316618d72a56856458c3cf0cd",
+          "image_id": "2a469f26e931382cb5c4f7ddc7e62c5ef3ddbe137d0259d711e1071bdc03c91d",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt3_dungeonA.tex",
+            "member_index": 5,
+            "byte_offset": 345856,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "e3a179015ffe121654c78a1d12008f5b263fc0745c9fa7e9f55279038429691e"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\4.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "2a469f26e931382cb5c4f7ddc7e62c5ef3ddbe137d0259d711e1071bdc03c91d",
+      "region_id": "confirmed-2a469f26e931382c-2",
+      "box": [
+        29.44,
+        164.035,
+        225.792,
+        193.98
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/005-bt3_dungeonA.png",
+          "file_sha256": "9ea51ec9ea149d1cdf749defb291f5592c3489b316618d72a56856458c3cf0cd",
+          "image_id": "2a469f26e931382cb5c4f7ddc7e62c5ef3ddbe137d0259d711e1071bdc03c91d",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt3_dungeonA.tex",
+            "member_index": 5,
+            "byte_offset": 345856,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "e3a179015ffe121654c78a1d12008f5b263fc0745c9fa7e9f55279038429691e"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\4.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "2a469f26e931382cb5c4f7ddc7e62c5ef3ddbe137d0259d711e1071bdc03c91d",
+      "region_id": "confirmed-2a469f26e931382c-3",
+      "box": [
+        153.856,
+        211.205,
+        190.464,
+        256.785
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/005-bt3_dungeonA.png",
+          "file_sha256": "9ea51ec9ea149d1cdf749defb291f5592c3489b316618d72a56856458c3cf0cd",
+          "image_id": "2a469f26e931382cb5c4f7ddc7e62c5ef3ddbe137d0259d711e1071bdc03c91d",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt3_dungeonA.tex",
+            "member_index": 5,
+            "byte_offset": 345856,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "e3a179015ffe121654c78a1d12008f5b263fc0745c9fa7e9f55279038429691e"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\4.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 19,
+      "image_id": "b0e517d687b53aa3103c0c1147787bada8dbce860b35c78311ebbba87711abb7",
+      "region_id": "confirmed-b0e517d687b53aa3-0",
+      "box": [
+        43.52,
+        5.565,
+        209.92,
+        23.055
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/006-bt3_dungeonB.png",
+          "file_sha256": "5568146397302a903953fae13700548f367e7f40f4d394f681b04ddaeee1cf7c",
+          "image_id": "b0e517d687b53aa3103c0c1147787bada8dbce860b35c78311ebbba87711abb7",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt3_dungeonB.tex",
+            "member_index": 6,
+            "byte_offset": 414848,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "85e0d69cefa3c6b4eb520198f17a96288c4343a6c0e30512718a2dd0dcd048c7"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\20.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "b0e517d687b53aa3103c0c1147787bada8dbce860b35c78311ebbba87711abb7",
+      "region_id": "confirmed-b0e517d687b53aa3-1",
+      "box": [
+        23.04,
+        27.56,
+        234.24,
+        81.355
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/006-bt3_dungeonB.png",
+          "file_sha256": "5568146397302a903953fae13700548f367e7f40f4d394f681b04ddaeee1cf7c",
+          "image_id": "b0e517d687b53aa3103c0c1147787bada8dbce860b35c78311ebbba87711abb7",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt3_dungeonB.tex",
+            "member_index": 6,
+            "byte_offset": 414848,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "85e0d69cefa3c6b4eb520198f17a96288c4343a6c0e30512718a2dd0dcd048c7"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\20.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 22,
+      "image_id": "b0e517d687b53aa3103c0c1147787bada8dbce860b35c78311ebbba87711abb7",
+      "region_id": "confirmed-b0e517d687b53aa3-2",
+      "box": [
+        29.44,
+        164.035,
+        225.792,
+        193.98
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/006-bt3_dungeonB.png",
+          "file_sha256": "5568146397302a903953fae13700548f367e7f40f4d394f681b04ddaeee1cf7c",
+          "image_id": "b0e517d687b53aa3103c0c1147787bada8dbce860b35c78311ebbba87711abb7",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt3_dungeonB.tex",
+            "member_index": 6,
+            "byte_offset": 414848,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "85e0d69cefa3c6b4eb520198f17a96288c4343a6c0e30512718a2dd0dcd048c7"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\20.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "b0e517d687b53aa3103c0c1147787bada8dbce860b35c78311ebbba87711abb7",
+      "region_id": "confirmed-b0e517d687b53aa3-3",
+      "box": [
+        153.856,
+        211.205,
+        190.464,
+        256.785
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/006-bt3_dungeonB.png",
+          "file_sha256": "5568146397302a903953fae13700548f367e7f40f4d394f681b04ddaeee1cf7c",
+          "image_id": "b0e517d687b53aa3103c0c1147787bada8dbce860b35c78311ebbba87711abb7",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt3_dungeonB.tex",
+            "member_index": 6,
+            "byte_offset": 414848,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "85e0d69cefa3c6b4eb520198f17a96288c4343a6c0e30512718a2dd0dcd048c7"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\20.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 19,
+      "image_id": "1ab5daf1780f9f51c40787ff63608219a0feabf3a184d4dc1a1ab046e3819f33",
+      "region_id": "confirmed-1ab5daf1780f9f51-0",
+      "box": [
+        43.52,
+        5.565,
+        209.92,
+        23.055
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/007-bt3_game.png",
+          "file_sha256": "7994af4ceb97c03a5b253505bc69f084174352f39ee1b9301f13814afbb60957",
+          "image_id": "1ab5daf1780f9f51c40787ff63608219a0feabf3a184d4dc1a1ab046e3819f33",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt3_game.tex",
+            "member_index": 7,
+            "byte_offset": 483840,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "6bbcc82b28fda86a4a02eb922bfdfdda9bd5a4ab18261763e8bbc8b423e2b35c"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\2.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "1ab5daf1780f9f51c40787ff63608219a0feabf3a184d4dc1a1ab046e3819f33",
+      "region_id": "confirmed-1ab5daf1780f9f51-1",
+      "box": [
+        23.04,
+        27.56,
+        234.24,
+        81.355
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/007-bt3_game.png",
+          "file_sha256": "7994af4ceb97c03a5b253505bc69f084174352f39ee1b9301f13814afbb60957",
+          "image_id": "1ab5daf1780f9f51c40787ff63608219a0feabf3a184d4dc1a1ab046e3819f33",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt3_game.tex",
+            "member_index": 7,
+            "byte_offset": 483840,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "6bbcc82b28fda86a4a02eb922bfdfdda9bd5a4ab18261763e8bbc8b423e2b35c"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\2.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "1ab5daf1780f9f51c40787ff63608219a0feabf3a184d4dc1a1ab046e3819f33",
+      "region_id": "confirmed-1ab5daf1780f9f51-2",
+      "box": [
+        29.44,
+        164.035,
+        225.792,
+        193.98
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/007-bt3_game.png",
+          "file_sha256": "7994af4ceb97c03a5b253505bc69f084174352f39ee1b9301f13814afbb60957",
+          "image_id": "1ab5daf1780f9f51c40787ff63608219a0feabf3a184d4dc1a1ab046e3819f33",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt3_game.tex",
+            "member_index": 7,
+            "byte_offset": 483840,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "6bbcc82b28fda86a4a02eb922bfdfdda9bd5a4ab18261763e8bbc8b423e2b35c"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\2.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "1ab5daf1780f9f51c40787ff63608219a0feabf3a184d4dc1a1ab046e3819f33",
+      "region_id": "confirmed-1ab5daf1780f9f51-3",
+      "box": [
+        153.856,
+        211.205,
+        190.464,
+        256.785
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/007-bt3_game.png",
+          "file_sha256": "7994af4ceb97c03a5b253505bc69f084174352f39ee1b9301f13814afbb60957",
+          "image_id": "1ab5daf1780f9f51c40787ff63608219a0feabf3a184d4dc1a1ab046e3819f33",
+          "width": 256,
+          "height": 265,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "bt3_game.tex",
+            "member_index": 7,
+            "byte_offset": 483840,
+            "size": 68920,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "6bbcc82b28fda86a4a02eb922bfdfdda9bd5a4ab18261763e8bbc8b423e2b35c"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\2.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 23,
+      "image_id": "9b358915fc6d8720fdb7008552df915c6fc44b104aba1fa6b2300733de75b386",
+      "region_id": "confirmed-9b358915fc6d8720-0",
+      "box": [
+        71.04,
+        1.75,
+        267.84,
+        29.05
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/008-s5d1.png",
+          "file_sha256": "e6c5ecd423f05ae81d171a680c893cfae773784962c42d2c7ccbca343608c252",
+          "image_id": "9b358915fc6d8720fdb7008552df915c6fc44b104aba1fa6b2300733de75b386",
+          "width": 320,
+          "height": 350,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "s5d1.tex",
+            "member_index": 8,
+            "byte_offset": 552832,
+            "size": 113080,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "c33ae0f3634713dbed6dedc1a83ae124a84eb261e8bb9cc75a6f17c49eb16573"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\13.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 24,
+      "image_id": "aece9ab7fea198f973e48cffa4bde48ec8831d12f4886ceae26b1260ace1e9eb",
+      "region_id": "confirmed-aece9ab7fea198f9-0",
+      "box": [
+        71.04,
+        1.75,
+        267.84,
+        29.05
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/009-s5d2.png",
+          "file_sha256": "af7baac44ef882049e054b97d088df4c24afa19b7b46840352628abaddba5edf",
+          "image_id": "aece9ab7fea198f973e48cffa4bde48ec8831d12f4886ceae26b1260ace1e9eb",
+          "width": 320,
+          "height": 350,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "s5d2.tex",
+            "member_index": 9,
+            "byte_offset": 665984,
+            "size": 113080,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "554bbd1e4f8bd52a51b795e05722c6d262121dbec23da1c2b343e3278021e012"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\15.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 25,
+      "image_id": "a30760659e8bbeaba678fd63e78505e1a409c986c6a203fbc69276e8c240b810",
+      "region_id": "confirmed-a30760659e8bbeab-0",
+      "box": [
+        71.04,
+        1.75,
+        267.84,
+        29.05
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/010-s6d1.png",
+          "file_sha256": "3ee3b815df8f70eb897f71660418ab3d6251b4d8e3bfbce3765d4891d072776a",
+          "image_id": "a30760659e8bbeaba678fd63e78505e1a409c986c6a203fbc69276e8c240b810",
+          "width": 320,
+          "height": 350,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "s6d1.tex",
+            "member_index": 10,
+            "byte_offset": 779136,
+            "size": 113080,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "459b75cec2937ebc51d2f187a1679205001085fc4dc89caf28ba64df9c84031e"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\14.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 26,
+      "image_id": "d8706d66fe8686260771c945e93214e50331a3f137896d09e90e806cc81985a4",
+      "region_id": "confirmed-d8706d66fe868626-0",
+      "box": [
+        71.04,
+        1.75,
+        267.84,
+        29.05
+      ],
+      "sources": [
+        {
+          "path": "Res/iidiskman/011-s6d2.png",
+          "file_sha256": "d7f631297a8553790baa0567dd71e61e4e2c3985b754def9f8d40afdb9a3fa91",
+          "image_id": "d8706d66fe8686260771c945e93214e50331a3f137896d09e90e806cc81985a4",
+          "width": 320,
+          "height": 350,
+          "provenance": {
+            "asset": "Res/iidiskman.lmp",
+            "texture_name": "s6d2.tex",
+            "member_index": 11,
+            "byte_offset": 892288,
+            "size": 113080,
+            "archive_sha256": "bfb9ee9431c55af147a3a14e4e17d0b0f9466c38fcd66fbee9f06455e30f6af9",
+            "member_sha256": "620284db3a04a7fc29834cd45bbe97524f77bf1fd14667c45b141effd8eefcd4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\16.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 27,
+      "image_id": "d581379efb25fea17ea6e872896752185fac0ca3e246ef8416ec8f96fe16531d",
+      "region_id": "confirmed-d581379efb25fea1-0",
+      "box": [
+        63.315,
+        17.01,
+        106.785,
+        56.133
+      ],
+      "sources": [
+        {
+          "path": "Res/ios/002-bt1.png",
+          "file_sha256": "24a5fde0812130833696cbf6291a718c06dfdd5f92e02385ab03848fac4b46f6",
+          "image_id": "d581379efb25fea17ea6e872896752185fac0ca3e246ef8416ec8f96fe16531d",
+          "width": 189,
+          "height": 189,
+          "provenance": {
+            "asset": "Res/ios.lmp",
+            "texture_name": "bt1.tex",
+            "member_index": 2,
+            "byte_offset": 12800,
+            "size": 36801,
+            "archive_sha256": "b92541bfcb2a7270de1a8b1cb3461ffd15d869f7f3da1e5ff02ca0f9aaf7707f",
+            "member_sha256": "25a38a499183bc8f6a0a9cf38dbb6ac0967e0dd3d52ea3dd6be21a6d38eff365"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\4.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 28,
+      "image_id": "7d3f995cc5a012edc40a219f93869fff856436c3a5bd2724b7206c4ab2b6d603",
+      "region_id": "confirmed-7d3f995cc5a012ed-0",
+      "box": [
+        65.205,
+        20.979,
+        112.455,
+        58.023
+      ],
+      "sources": [
+        {
+          "path": "Res/ios/003-bt2.png",
+          "file_sha256": "59630d212f2ec995c9c81e53478a55a8229875def0d1ff1f0e2421c5c9523640",
+          "image_id": "7d3f995cc5a012edc40a219f93869fff856436c3a5bd2724b7206c4ab2b6d603",
+          "width": 189,
+          "height": 189,
+          "provenance": {
+            "asset": "Res/ios.lmp",
+            "texture_name": "bt2.tex",
+            "member_index": 3,
+            "byte_offset": 49664,
+            "size": 36801,
+            "archive_sha256": "b92541bfcb2a7270de1a8b1cb3461ffd15d869f7f3da1e5ff02ca0f9aaf7707f",
+            "member_sha256": "224c55108bb8f6a4864be1a7a8ced18e4a5713ff78cf103ee7cb1e8b4d7e9566"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\15.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 29,
+      "image_id": "f34ae0e99b5381b3e728e596ff2ab55fadc4608bac0adcfd43b05267e724e1fc",
+      "region_id": "confirmed-f34ae0e99b5381b3-0",
+      "box": [
+        0.032,
+        0.8,
+        31.136,
+        15.2
+      ],
+      "sources": [
+        {
+          "path": "Res/ios/010-ESC.png",
+          "file_sha256": "4cd10aa78b001be05279910ec242b7ecbb2a5ab6507649d6cd8c02843d196e1f",
+          "image_id": "f34ae0e99b5381b3e728e596ff2ab55fadc4608bac0adcfd43b05267e724e1fc",
+          "width": 32,
+          "height": 16,
+          "provenance": {
+            "asset": "Res/ios.lmp",
+            "texture_name": "ESC.tex",
+            "member_index": 10,
+            "byte_offset": 154240,
+            "size": 1592,
+            "archive_sha256": "b92541bfcb2a7270de1a8b1cb3461ffd15d869f7f3da1e5ff02ca0f9aaf7707f",
+            "member_sha256": "eacbdf8e398cffc4e7d9e5b1500762c2489f19fb6aab36bdd36d0cb8344d854a"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\9.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 30,
+      "image_id": "67af05f586e1d8e384942891a38a6cfde55a0457ebf7183bfb6031f2637c5c92",
+      "region_id": "confirmed-67af05f586e1d8e3-0",
+      "box": [
+        10.8,
+        7.52,
+        62.72,
+        62.32
+      ],
+      "sources": [
+        {
+          "path": "Res/ios/038-youtube.png",
+          "file_sha256": "6cc3fabcbb7463793fdd9157687257da4fc8a03fa6c3768905e1167526ac3cfd",
+          "image_id": "67af05f586e1d8e384942891a38a6cfde55a0457ebf7183bfb6031f2637c5c92",
+          "width": 80,
+          "height": 80,
+          "provenance": {
+            "asset": "Res/ios.lmp",
+            "texture_name": "youtube.tex",
+            "member_index": 38,
+            "byte_offset": 313984,
+            "size": 7480,
+            "archive_sha256": "b92541bfcb2a7270de1a8b1cb3461ffd15d869f7f3da1e5ff02ca0f9aaf7707f",
+            "member_sha256": "43b0681587125c866e0409f3f4c67897ee29c7eb2b4b44cd3cdc9b123bba8131"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\12.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 31,
+      "image_id": "40ca4098dc0201e440d0f96d0aab4aec214046475a0856aa116b56e05e884f2d",
+      "region_id": "confirmed-40ca4098dc0201e4-0",
+      "box": [
+        122.88,
+        68.096,
+        300.8,
+        105.728
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/002-demo_hints_pc.png",
+          "file_sha256": "338d5f03a6a667cf907362c5d24d2264c5f2792331c1b5ca69acdc3ee58461f3",
+          "image_id": "40ca4098dc0201e440d0f96d0aab4aec214046475a0856aa116b56e05e884f2d",
+          "width": 1280,
+          "height": 896,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "demo_hints_pc.tex",
+            "member_index": 2,
+            "byte_offset": 581632,
+            "size": 1147960,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "bd58ca0ba521f747902d4b37053ad18632ab5f0292f17542fc59d0cd1aef8240"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\8.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 32,
+      "image_id": "40ca4098dc0201e440d0f96d0aab4aec214046475a0856aa116b56e05e884f2d",
+      "region_id": "confirmed-40ca4098dc0201e4-1",
+      "box": [
+        124.16,
+        137.088,
+        911.36,
+        208.768
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/002-demo_hints_pc.png",
+          "file_sha256": "338d5f03a6a667cf907362c5d24d2264c5f2792331c1b5ca69acdc3ee58461f3",
+          "image_id": "40ca4098dc0201e440d0f96d0aab4aec214046475a0856aa116b56e05e884f2d",
+          "width": 1280,
+          "height": 896,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "demo_hints_pc.tex",
+            "member_index": 2,
+            "byte_offset": 581632,
+            "size": 1147960,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "bd58ca0ba521f747902d4b37053ad18632ab5f0292f17542fc59d0cd1aef8240"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\8.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 33,
+      "image_id": "40ca4098dc0201e440d0f96d0aab4aec214046475a0856aa116b56e05e884f2d",
+      "region_id": "confirmed-40ca4098dc0201e4-2",
+      "box": [
+        124.16,
+        244.608,
+        965.12,
+        353.92
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/002-demo_hints_pc.png",
+          "file_sha256": "338d5f03a6a667cf907362c5d24d2264c5f2792331c1b5ca69acdc3ee58461f3",
+          "image_id": "40ca4098dc0201e440d0f96d0aab4aec214046475a0856aa116b56e05e884f2d",
+          "width": 1280,
+          "height": 896,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "demo_hints_pc.tex",
+            "member_index": 2,
+            "byte_offset": 581632,
+            "size": 1147960,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "bd58ca0ba521f747902d4b37053ad18632ab5f0292f17542fc59d0cd1aef8240"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\8.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 34,
+      "image_id": "40ca4098dc0201e440d0f96d0aab4aec214046475a0856aa116b56e05e884f2d",
+      "region_id": "confirmed-40ca4098dc0201e4-3",
+      "box": [
+        122.88,
+        387.968,
+        259.84,
+        427.392
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/002-demo_hints_pc.png",
+          "file_sha256": "338d5f03a6a667cf907362c5d24d2264c5f2792331c1b5ca69acdc3ee58461f3",
+          "image_id": "40ca4098dc0201e440d0f96d0aab4aec214046475a0856aa116b56e05e884f2d",
+          "width": 1280,
+          "height": 896,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "demo_hints_pc.tex",
+            "member_index": 2,
+            "byte_offset": 581632,
+            "size": 1147960,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "bd58ca0ba521f747902d4b37053ad18632ab5f0292f17542fc59d0cd1aef8240"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\8.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 35,
+      "image_id": "40ca4098dc0201e440d0f96d0aab4aec214046475a0856aa116b56e05e884f2d",
+      "region_id": "confirmed-40ca4098dc0201e4-4",
+      "box": [
+        124.16,
+        461.44,
+        894.72,
+        566.272
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/002-demo_hints_pc.png",
+          "file_sha256": "338d5f03a6a667cf907362c5d24d2264c5f2792331c1b5ca69acdc3ee58461f3",
+          "image_id": "40ca4098dc0201e440d0f96d0aab4aec214046475a0856aa116b56e05e884f2d",
+          "width": 1280,
+          "height": 896,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "demo_hints_pc.tex",
+            "member_index": 2,
+            "byte_offset": 581632,
+            "size": 1147960,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "bd58ca0ba521f747902d4b37053ad18632ab5f0292f17542fc59d0cd1aef8240"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\8.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 36,
+      "image_id": "40ca4098dc0201e440d0f96d0aab4aec214046475a0856aa116b56e05e884f2d",
+      "region_id": "confirmed-40ca4098dc0201e4-5",
+      "box": [
+        124.16,
+        603.008,
+        258.56,
+        637.952
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/002-demo_hints_pc.png",
+          "file_sha256": "338d5f03a6a667cf907362c5d24d2264c5f2792331c1b5ca69acdc3ee58461f3",
+          "image_id": "40ca4098dc0201e440d0f96d0aab4aec214046475a0856aa116b56e05e884f2d",
+          "width": 1280,
+          "height": 896,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "demo_hints_pc.tex",
+            "member_index": 2,
+            "byte_offset": 581632,
+            "size": 1147960,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "bd58ca0ba521f747902d4b37053ad18632ab5f0292f17542fc59d0cd1aef8240"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\8.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 37,
+      "image_id": "40ca4098dc0201e440d0f96d0aab4aec214046475a0856aa116b56e05e884f2d",
+      "region_id": "confirmed-40ca4098dc0201e4-6",
+      "box": [
+        122.88,
+        673.792,
+        972.8,
+        781.312
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/002-demo_hints_pc.png",
+          "file_sha256": "338d5f03a6a667cf907362c5d24d2264c5f2792331c1b5ca69acdc3ee58461f3",
+          "image_id": "40ca4098dc0201e440d0f96d0aab4aec214046475a0856aa116b56e05e884f2d",
+          "width": 1280,
+          "height": 896,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "demo_hints_pc.tex",
+            "member_index": 2,
+            "byte_offset": 581632,
+            "size": 1147960,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "bd58ca0ba521f747902d4b37053ad18632ab5f0292f17542fc59d0cd1aef8240"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\8.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 38,
+      "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+      "region_id": "confirmed-838c9591154173b2-0",
+      "box": [
+        407.04,
+        79.744,
+        600.32,
+        173.824
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/003-demo_pc.png",
+          "file_sha256": "139cfc84b390f94ab603bc13f9417c7d56ea2edd490beee350c817dd14e074cc",
+          "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+          "width": 1280,
+          "height": 896,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "demo_pc.tex",
+            "member_index": 3,
+            "byte_offset": 1730560,
+            "size": 1147960,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "4c97ff7d3953051409f4e3865bdc0226ec688607a59ef5ce793f2d559ba4b609"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\16.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 39,
+      "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+      "region_id": "confirmed-838c9591154173b2-1",
+      "box": [
+        385.28,
+        169.344,
+        591.36,
+        282.24
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/003-demo_pc.png",
+          "file_sha256": "139cfc84b390f94ab603bc13f9417c7d56ea2edd490beee350c817dd14e074cc",
+          "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+          "width": 1280,
+          "height": 896,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "demo_pc.tex",
+            "member_index": 3,
+            "byte_offset": 1730560,
+            "size": 1147960,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "4c97ff7d3953051409f4e3865bdc0226ec688607a59ef5ce793f2d559ba4b609"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\16.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 40,
+      "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+      "region_id": "confirmed-838c9591154173b2-2",
+      "box": [
+        633.6,
+        58.24,
+        1260.8,
+        105.728
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/003-demo_pc.png",
+          "file_sha256": "139cfc84b390f94ab603bc13f9417c7d56ea2edd490beee350c817dd14e074cc",
+          "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+          "width": 1280,
+          "height": 896,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "demo_pc.tex",
+            "member_index": 3,
+            "byte_offset": 1730560,
+            "size": 1147960,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "4c97ff7d3953051409f4e3865bdc0226ec688607a59ef5ce793f2d559ba4b609"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\16.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 41,
+      "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+      "region_id": "confirmed-838c9591154173b2-3",
+      "box": [
+        810.24,
+        149.632,
+        1081.6,
+        191.744
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/003-demo_pc.png",
+          "file_sha256": "139cfc84b390f94ab603bc13f9417c7d56ea2edd490beee350c817dd14e074cc",
+          "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+          "width": 1280,
+          "height": 896,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "demo_pc.tex",
+            "member_index": 3,
+            "byte_offset": 1730560,
+            "size": 1147960,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "4c97ff7d3953051409f4e3865bdc0226ec688607a59ef5ce793f2d559ba4b609"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\16.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 27,
+      "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+      "region_id": "confirmed-838c9591154173b2-4",
+      "box": [
+        44.8,
+        546.56,
+        601.6,
+        742.784
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/003-demo_pc.png",
+          "file_sha256": "139cfc84b390f94ab603bc13f9417c7d56ea2edd490beee350c817dd14e074cc",
+          "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+          "width": 1280,
+          "height": 896,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "demo_pc.tex",
+            "member_index": 3,
+            "byte_offset": 1730560,
+            "size": 1147960,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "4c97ff7d3953051409f4e3865bdc0226ec688607a59ef5ce793f2d559ba4b609"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\16.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 42,
+      "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+      "region_id": "confirmed-838c9591154173b2-5",
+      "box": [
+        355.84,
+        734.72,
+        902.4,
+        766.976
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/003-demo_pc.png",
+          "file_sha256": "139cfc84b390f94ab603bc13f9417c7d56ea2edd490beee350c817dd14e074cc",
+          "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+          "width": 1280,
+          "height": 896,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "demo_pc.tex",
+            "member_index": 3,
+            "byte_offset": 1730560,
+            "size": 1147960,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "4c97ff7d3953051409f4e3865bdc0226ec688607a59ef5ce793f2d559ba4b609"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\16.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 43,
+      "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+      "region_id": "confirmed-838c9591154173b2-6",
+      "box": [
+        38.4,
+        778.624,
+        72.96,
+        795.648
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/003-demo_pc.png",
+          "file_sha256": "139cfc84b390f94ab603bc13f9417c7d56ea2edd490beee350c817dd14e074cc",
+          "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+          "width": 1280,
+          "height": 896,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "demo_pc.tex",
+            "member_index": 3,
+            "byte_offset": 1730560,
+            "size": 1147960,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "4c97ff7d3953051409f4e3865bdc0226ec688607a59ef5ce793f2d559ba4b609"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\16.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 44,
+      "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+      "region_id": "confirmed-838c9591154173b2-7",
+      "box": [
+        94.72,
+        792.064,
+        166.4,
+        841.344
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/003-demo_pc.png",
+          "file_sha256": "139cfc84b390f94ab603bc13f9417c7d56ea2edd490beee350c817dd14e074cc",
+          "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+          "width": 1280,
+          "height": 896,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "demo_pc.tex",
+            "member_index": 3,
+            "byte_offset": 1730560,
+            "size": 1147960,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "4c97ff7d3953051409f4e3865bdc0226ec688607a59ef5ce793f2d559ba4b609"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\16.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 45,
+      "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+      "region_id": "confirmed-838c9591154173b2-8",
+      "box": [
+        39.68,
+        841.344,
+        125.44,
+        854.784
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/003-demo_pc.png",
+          "file_sha256": "139cfc84b390f94ab603bc13f9417c7d56ea2edd490beee350c817dd14e074cc",
+          "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+          "width": 1280,
+          "height": 896,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "demo_pc.tex",
+            "member_index": 3,
+            "byte_offset": 1730560,
+            "size": 1147960,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "4c97ff7d3953051409f4e3865bdc0226ec688607a59ef5ce793f2d559ba4b609"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\16.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 46,
+      "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+      "region_id": "confirmed-838c9591154173b2-9",
+      "box": [
+        133.12,
+        841.344,
+        185.6,
+        854.784
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/003-demo_pc.png",
+          "file_sha256": "139cfc84b390f94ab603bc13f9417c7d56ea2edd490beee350c817dd14e074cc",
+          "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+          "width": 1280,
+          "height": 896,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "demo_pc.tex",
+            "member_index": 3,
+            "byte_offset": 1730560,
+            "size": 1147960,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "4c97ff7d3953051409f4e3865bdc0226ec688607a59ef5ce793f2d559ba4b609"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\16.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 47,
+      "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+      "region_id": "confirmed-838c9591154173b2-10",
+      "box": [
+        956.16,
+        803.712,
+        1108.48,
+        856.576
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/003-demo_pc.png",
+          "file_sha256": "139cfc84b390f94ab603bc13f9417c7d56ea2edd490beee350c817dd14e074cc",
+          "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+          "width": 1280,
+          "height": 896,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "demo_pc.tex",
+            "member_index": 3,
+            "byte_offset": 1730560,
+            "size": 1147960,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "4c97ff7d3953051409f4e3865bdc0226ec688607a59ef5ce793f2d559ba4b609"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\16.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 48,
+      "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+      "region_id": "confirmed-838c9591154173b2-11",
+      "box": [
+        1126.4,
+        806.4,
+        1235.2,
+        853.888
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/003-demo_pc.png",
+          "file_sha256": "139cfc84b390f94ab603bc13f9417c7d56ea2edd490beee350c817dd14e074cc",
+          "image_id": "838c9591154173b24c26c8197a147678a99dec689517210ab46c0991c20f3e41",
+          "width": 1280,
+          "height": 896,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "demo_pc.tex",
+            "member_index": 3,
+            "byte_offset": 1730560,
+            "size": 1147960,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "4c97ff7d3953051409f4e3865bdc0226ec688607a59ef5ce793f2d559ba4b609"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\16.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 27,
+      "image_id": "a6df9dc7c367f3c9e380ee4a9b7f3d76486ca0da1b574372fc973ea5469d8238",
+      "region_id": "confirmed-a6df9dc7c367f3c9-0",
+      "box": [
+        177.6,
+        23.936,
+        771.84,
+        202.912
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/024-legalscreen_pc.png",
+          "file_sha256": "158995106e649335701f4c7e35dce1f25bacbc481d1a62c00273100364a96e36",
+          "image_id": "a6df9dc7c367f3c9e380ee4a9b7f3d76486ca0da1b574372fc973ea5469d8238",
+          "width": 960,
+          "height": 544,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "legalscreen_pc.tex",
+            "member_index": 24,
+            "byte_offset": 8654848,
+            "size": 523320,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "f1a4d79c83fd4a79d39a45ab22a50788c222b04942609656d8c7b6ebc6930bfc"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\17.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 49,
+      "image_id": "a6df9dc7c367f3c9e380ee4a9b7f3d76486ca0da1b574372fc973ea5469d8238",
+      "region_id": "confirmed-a6df9dc7c367f3c9-1",
+      "box": [
+        317.76,
+        192.032,
+        796.8,
+        249.152
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/024-legalscreen_pc.png",
+          "file_sha256": "158995106e649335701f4c7e35dce1f25bacbc481d1a62c00273100364a96e36",
+          "image_id": "a6df9dc7c367f3c9e380ee4a9b7f3d76486ca0da1b574372fc973ea5469d8238",
+          "width": 960,
+          "height": 544,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "legalscreen_pc.tex",
+            "member_index": 24,
+            "byte_offset": 8654848,
+            "size": 523320,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "f1a4d79c83fd4a79d39a45ab22a50788c222b04942609656d8c7b6ebc6930bfc"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\17.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 50,
+      "image_id": "a6df9dc7c367f3c9e380ee4a9b7f3d76486ca0da1b574372fc973ea5469d8238",
+      "region_id": "confirmed-a6df9dc7c367f3c9-2",
+      "box": [
+        215.04,
+        305.728,
+        739.2,
+        347.072
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/024-legalscreen_pc.png",
+          "file_sha256": "158995106e649335701f4c7e35dce1f25bacbc481d1a62c00273100364a96e36",
+          "image_id": "a6df9dc7c367f3c9e380ee4a9b7f3d76486ca0da1b574372fc973ea5469d8238",
+          "width": 960,
+          "height": 544,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "legalscreen_pc.tex",
+            "member_index": 24,
+            "byte_offset": 8654848,
+            "size": 523320,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "f1a4d79c83fd4a79d39a45ab22a50788c222b04942609656d8c7b6ebc6930bfc"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\17.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 51,
+      "image_id": "a6df9dc7c367f3c9e380ee4a9b7f3d76486ca0da1b574372fc973ea5469d8238",
+      "region_id": "confirmed-a6df9dc7c367f3c9-3",
+      "box": [
+        125.76,
+        367.744,
+        820.8,
+        471.104
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/024-legalscreen_pc.png",
+          "file_sha256": "158995106e649335701f4c7e35dce1f25bacbc481d1a62c00273100364a96e36",
+          "image_id": "a6df9dc7c367f3c9e380ee4a9b7f3d76486ca0da1b574372fc973ea5469d8238",
+          "width": 960,
+          "height": 544,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "legalscreen_pc.tex",
+            "member_index": 24,
+            "byte_offset": 8654848,
+            "size": 523320,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "f1a4d79c83fd4a79d39a45ab22a50788c222b04942609656d8c7b6ebc6930bfc"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\17.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 27,
+      "image_id": "43730583123c4a527736edccb52e174daa8ad5b36b15aac693dfb0ccb0572bb6",
+      "region_id": "confirmed-43730583123c4a52-0",
+      "box": [
+        67.84,
+        21.952,
+        558.72,
+        192.192
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/025-legalscreenaus_pc.png",
+          "file_sha256": "2a6e940f7674108244d4c5a3aab26787f692b957e9cc7f134f5cc1cfa8d1f590",
+          "image_id": "43730583123c4a527736edccb52e174daa8ad5b36b15aac693dfb0ccb0572bb6",
+          "width": 640,
+          "height": 448,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "legalscreenaus_pc.tex",
+            "member_index": 25,
+            "byte_offset": 9179136,
+            "size": 287800,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "a0b4c8f06a4aa32138a4bf5695b73588eac0732c8f3c375ffbea4f630af7aa96"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\10.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 52,
+      "image_id": "43730583123c4a527736edccb52e174daa8ad5b36b15aac693dfb0ccb0572bb6",
+      "region_id": "confirmed-43730583123c4a52-1",
+      "box": [
+        60.8,
+        291.2,
+        574.08,
+        379.904
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/025-legalscreenaus_pc.png",
+          "file_sha256": "2a6e940f7674108244d4c5a3aab26787f692b957e9cc7f134f5cc1cfa8d1f590",
+          "image_id": "43730583123c4a527736edccb52e174daa8ad5b36b15aac693dfb0ccb0572bb6",
+          "width": 640,
+          "height": 448,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "legalscreenaus_pc.tex",
+            "member_index": 25,
+            "byte_offset": 9179136,
+            "size": 287800,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "a0b4c8f06a4aa32138a4bf5695b73588eac0732c8f3c375ffbea4f630af7aa96"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\10.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 53,
+      "image_id": "43730583123c4a527736edccb52e174daa8ad5b36b15aac693dfb0ccb0572bb6",
+      "region_id": "confirmed-43730583123c4a52-2",
+      "box": [
+        74.88,
+        387.968,
+        565.76,
+        418.88
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/025-legalscreenaus_pc.png",
+          "file_sha256": "2a6e940f7674108244d4c5a3aab26787f692b957e9cc7f134f5cc1cfa8d1f590",
+          "image_id": "43730583123c4a527736edccb52e174daa8ad5b36b15aac693dfb0ccb0572bb6",
+          "width": 640,
+          "height": 448,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "legalscreenaus_pc.tex",
+            "member_index": 25,
+            "byte_offset": 9179136,
+            "size": 287800,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "a0b4c8f06a4aa32138a4bf5695b73588eac0732c8f3c375ffbea4f630af7aa96"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\10.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    },
+    {
+      "csv_row": 27,
+      "image_id": "d023f668ba6ffccaab6c0d60b1433f6a29aea1729917b41e87f3cadfadb01cad",
+      "region_id": "confirmed-d023f668ba6ffcca-0",
+      "box": [
+        67.84,
+        36.0,
+        565.12,
+        207.84
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/026-legalscreeneur_pc.png",
+          "file_sha256": "ea6631d460a7f659d2f320130a91de4005553997a1776dcfc312c38ce28523ee",
+          "image_id": "d023f668ba6ffccaab6c0d60b1433f6a29aea1729917b41e87f3cadfadb01cad",
+          "width": 640,
+          "height": 480,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "legalscreeneur_pc.tex",
+            "member_index": 26,
+            "byte_offset": 9467904,
+            "size": 308280,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "919a6abc3f2e8867fb67a7b7781154ce1297c9ac965c507a010ac8adaf88bca1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\3.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 54,
+      "image_id": "d023f668ba6ffccaab6c0d60b1433f6a29aea1729917b41e87f3cadfadb01cad",
+      "region_id": "confirmed-d023f668ba6ffcca-1",
+      "box": [
+        40.96,
+        238.08,
+        595.84,
+        333.12
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/026-legalscreeneur_pc.png",
+          "file_sha256": "ea6631d460a7f659d2f320130a91de4005553997a1776dcfc312c38ce28523ee",
+          "image_id": "d023f668ba6ffccaab6c0d60b1433f6a29aea1729917b41e87f3cadfadb01cad",
+          "width": 640,
+          "height": 480,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "legalscreeneur_pc.tex",
+            "member_index": 26,
+            "byte_offset": 9467904,
+            "size": 308280,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "919a6abc3f2e8867fb67a7b7781154ce1297c9ac965c507a010ac8adaf88bca1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\3.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 55,
+      "image_id": "d023f668ba6ffccaab6c0d60b1433f6a29aea1729917b41e87f3cadfadb01cad",
+      "region_id": "confirmed-d023f668ba6ffcca-2",
+      "box": [
+        49.28,
+        352.8,
+        574.72,
+        402.24
+      ],
+      "sources": [
+        {
+          "path": "Res/Loading/026-legalscreeneur_pc.png",
+          "file_sha256": "ea6631d460a7f659d2f320130a91de4005553997a1776dcfc312c38ce28523ee",
+          "image_id": "d023f668ba6ffccaab6c0d60b1433f6a29aea1729917b41e87f3cadfadb01cad",
+          "width": 640,
+          "height": 480,
+          "provenance": {
+            "asset": "Res/Loading.lmp",
+            "texture_name": "legalscreeneur_pc.tex",
+            "member_index": 26,
+            "byte_offset": 9467904,
+            "size": 308280,
+            "archive_sha256": "34352a7672a0b909acb11bba46b20fd956839368d5d8461cc25867a8fafb866f",
+            "member_sha256": "919a6abc3f2e8867fb67a7b7781154ce1297c9ac965c507a010ac8adaf88bca1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Legible lettering checked visually.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\c8655e1514cd551297d6a1873b6b9973fe93e84bdf381152330ca2d3b34accf0\\3.png",
+        "package_hash": "d7ba7b3d59693d1a1951c0dfab8706b3ffa56483b2454f3fc7c8cd4b62ec9bfa"
+      }
+    },
+    {
+      "csv_row": 27,
+      "image_id": "41e0f0634fb10098d4289b231a9cbaf402115bdb7fdf66970e4fcdcdb8d4b4a5",
+      "region_id": "confirmed-41e0f0634fb10098-0",
+      "box": [
+        73.817,
+        220.16,
+        302.878,
+        293.888
+      ],
+      "sources": [
+        {
+          "path": "Res/shell/000-book512.png",
+          "file_sha256": "975851ef117500c4f6816bbc2d92192e0e82de3c2304dfb8e501a6ad43007941",
+          "image_id": "41e0f0634fb10098d4289b231a9cbaf402115bdb7fdf66970e4fcdcdb8d4b4a5",
+          "width": 761,
+          "height": 512,
+          "provenance": {
+            "asset": "Res/shell.lmp",
+            "texture_name": "book512.tex",
+            "member_index": 0,
+            "byte_offset": 1664,
+            "size": 390712,
+            "archive_sha256": "7e09b59ca7485960e2e9875f948309e7b211fbe8b242a1727c22dcb8d391ac3b",
+            "member_sha256": "2ef6ac0be3e9e68f963ebcb3bc547c25f3d3514fdf7a092a289426206e9f05d9"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Visible lettering checked against the texture.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex current conversation",
+        "evidence": "tiered\\agent\\a148706a030045e7e86f79693ebf14d643b3d1ff6f35b598b715d55c7f421239\\9.png",
+        "package_hash": "e6f8ec0fed0a1da0259d8fa9580fc4e3e4948c4b8afc25f1ce6cd356fb3c5676"
+      }
+    }
+  ],
+  "scan_hash": "31346876dce24017399384a9f0356e270d54db884a6679cc2821f0507ad56680",
+  "plan_hash": "52fc48e8d32003c4067ca4e98ff2ab531437289da492ee0d69aaea5f69bdfbed",
+  "unresolved_image_ids": [],
+  "scope": "visually_confirmed_subset",
+  "human_approval": false
+}
