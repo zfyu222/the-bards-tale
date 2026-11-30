@@ -60,6 +60,11 @@
 - Steam Build 7828788 已安装图片测试载荷 `Res/iidiskman.lmp`。替换该容器的 6 个 TEX 成员，保留原调色板和未改区域的像素索引。安装 SHA-256 为 `b54cf31f197fd9efd67bacdeed372737d6f2e1151a223a927d73e57553dd6312`。原件位于 `Analysis/original-steam-7828788/Res/iidiskman.lmp`，实机显示待用户测试。
 - 同一版本已安装 `Res/Loading.lmp` 的 4 个中文贴图，其中 3 张开场版权画面使用《新冰城传说》。安装 SHA-256 为 `b368e55d9d852451f7d8af034d43cdefc7ac09cc93951af51d1b9dadb51cbd75`，原件位于 `Analysis/original-steam-7828788/Res/Loading.lmp`。
 - 改名涉及 4 条常规译文和 5 条图片译文。已回读核对 `Glob` 和 `TM` 语言表及 3 张开场贴图，并校验本机安装文件的 SHA-256。安装报告为 `Analysis/local-title-install.json`。
+- 字库根据 Noto Serif SC 的字形上边距恢复裁剪后的垂直偏移，修正“一”和中文标点的位置。依据 REA 6.4.0 和 Ghidra 12.1.4 对 PC 排版函数 `0x6610d0` 的检查，引擎在空格字形处按段计算换行，字幕调用的宽度参数为 560。
+- `build_vat_patch.py` 逐次构建都按三套字库的最大字宽检查所有常规译文。连续中文按 384 排版单位预留余量，优先在标点处分段，保留格式符和 URL。19 份语言表中共 2,487 条增加了可换行点，包括 Ho 和 TM 的酒馆歌词。正式 CSV 保留原译文。构建会回读全量语言表，遇到仍无法分段的超宽中文时停止，并输出 `layout-report.json`。旧版 Mac 帮助中的长 URL 保留完整，单独列入报告。
+- Steam Build 7828788 已同步全量排版修订，安装清单及 22 个文件逐项校验通过。本机报告为 `Analysis/local-wrap-install.json`。字幕边距、换行行数、动态 UI 和歌曲时间轴仍须游戏内核对。
+- 载入提示 `Glob` ID 118 曾在字体切换时复用由 `gamefonta_pc.fnt` 转换的字形编号，再用 `gamefonta_inxile_pc.fnt` 绘制，导致「读取中……」变成无关字形。三套字库现在统一新增字形的编号，保留原字形记录和字距表。构建检查全部 2,590 个正式译文用字及符号的跨字体兼容性，游戏专用控制符沿用原引擎处理。已离线复现旧编号错配并验证新编号可以跨三套字库互用，安装报告为 `Analysis/local-shared-fonts-install.json`。
+- 后续全量审计区分了引擎专用指令和实际使用字库绘制的图标。攻击、防御、保存等 10 种图标沿用原版位图，在三套字库中统一编号。构建校验 2,604 个译文用字和符号，并逐条回读 19 份语言表中的字形编号。更新一份字库和两份语言表后，本机与候选载荷的全部 22 个文件哈希一致，记录见 `Analysis/local-full-font-audit-install.json`。图标的实际显示仍待复测。
 
 ## 已知问题
 
@@ -71,13 +76,14 @@
 - 2026-11-27 初始化汉化项目，启用图片文字汉化。
 - 2026-11-27 正式文本 6,339 条通过审校，启动等 10 张图片及常规文本同步到本机 Steam 版。
 - 2026-11-27 汉化用名改为《新冰城传说》，新版常规文本和开场贴图同步到本机 Steam 版。
+- 2026-11-30 调整中文字幕断行点和中文字形垂直偏移，本机已同步。
+- 2026-11-30 将字幕断行扩展为全量字宽检查，覆盖酒馆歌词并同步本机。
 
 ## 对外发布
 
-- 首版规划为 `新冰城传说_子非鱼汉化1.0.zip`，支持 Windows Steam Build 7828788，使用英语语言槽及原游戏启动入口。
-- 候选载荷包括 19 份 VAT 语言表、3 个 LMP 文件，共 22 个资源。隔离安装、重复安装、覆盖升级、卸载及载荷损坏回放均通过。候选清单和安装配置位于 `Dispatch/`。
-- 发布封面根据 Steam 官方主图制作，成图保存在本地 `Dispatch/Artwork/title.png`，来源见[封面记录](Dispatch/Artwork/source.md)。
-- 发布包将在完成游戏内验证后通过下列 Releases 页面提供。
+- v1.0 `新冰城传说_子非鱼汉化1.0.zip` 支持 Windows Steam Build 7828788，使用英语语言槽及原游戏启动入口。
+- 载荷包括 19 份 VAT 语言表、3 个 LMP 文件，共 22 个资源。安装配置和载荷清单位于 `Dispatch/`。
+- 发布封面根据 Steam 官方主图制作。[封面](Dispatch/Artwork/title.jpg) · [封面来源](Dispatch/Artwork/source.md)
 - [项目 Releases](https://github.com/zfyu222/the-bards-tale/releases/) · [问题反馈](https://github.com/zfyu222/the-bards-tale/issues)
 
 ### 开发与重建
