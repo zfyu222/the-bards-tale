@@ -16,10 +16,11 @@
   "upgrade": "覆盖解压新版补丁后，双击‘安装汉化.cmd’。",
   "uninstall": "双击‘卸载汉化.cmd’。",
   "feedback_url": null,
-  "feedback_name": null,
+  "feedback_name": "《新冰城传说》问题反馈",
   "changes": "首次发布。",
-  "release_date": "待定",
+  "release_date": "2026-11-30",
   "launch_mode": "original_exe",
   "feedback_mode": "github_issues",
-  "issues_url": "https://github.com/zfyu222/the-bards-tale/issues"
+  "issues_url": "https://github.com/zfyu222/the-bards-tale/issues",
+  "release_url": "https://github.com/zfyu222/the-bards-tale/releases/tag/v1.0"
 }

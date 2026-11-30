@@ -82,6 +82,7 @@
 ## 对外发布
 
 - v1.0 `新冰城传说_子非鱼汉化1.0.zip` 支持 Windows Steam Build 7828788，使用英语语言槽及原游戏启动入口。
+- 2026-11-30 已发布 v1.0。ZIP 完整性、隔离安装与升级、卸载以及公开下载的 SHA-256 均已校验。[v1.0 发布页](https://github.com/zfyu222/the-bards-tale/releases/tag/v1.0)
 - 载荷包括 19 份 VAT 语言表、3 个 LMP 文件，共 22 个资源。安装配置和载荷清单位于 `Dispatch/`。
 - 发布封面根据 Steam 官方主图制作。[封面](Dispatch/Artwork/title.jpg) · [封面来源](Dispatch/Artwork/source.md)
 - [项目 Releases](https://github.com/zfyu222/the-bards-tale/releases/) · [问题反馈](https://github.com/zfyu222/the-bards-tale/issues)
