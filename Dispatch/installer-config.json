@@ -365,6 +365,18 @@
     {
       "path": "Res/font.lmp",
       "sha256": "7286729aef2fa6bf6b8870b28d7355cee1cf39cdf4af5de894c5ab165b693175"
+    },
+    {
+      "path": "Res/Levels/Glob/vat/English.lang",
+      "sha256": "e2ed2998a671c3b8b1377c8e9e8a1f0b268118195631a7afe8d3cc78ba552a84"
+    },
+    {
+      "path": "Res/Levels/TM/vat/English.lang",
+      "sha256": "8fb9d35c240d4276adabfd877bd1a46c303d4386046daa01ab7cf510445316bb"
+    },
+    {
+      "path": "Res/Loading.lmp",
+      "sha256": "27e57d6e1f74f74735fac5a4ad824729e51485b57a2fc0ee3e80ceb2957e59fb"
     }
   ]
 }

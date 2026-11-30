@@ -1,9 +1,9 @@
-# 《新冰城传说》汉化项目
+# 《新冰城传奇》汉化项目
 
 ## 游戏信息
 
 - 原名：The Bard's Tale ARPG: Remastered and Resnarkled
-- 中文名：新冰城传说（汉化用名）
+- 中文名：新冰城传奇
 - 开发商：inXile Entertainment
 - 发行商：inXile Entertainment、Xbox Game Studios
 - 平台与版本：Steam Windows，AppID 41900，本机 Build ID 7828788
@@ -58,8 +58,9 @@
 - `Res/font.lmp` 的三个 PC 字库保留原字形、索引和字距表，新增中文字形采用 Noto Serif SC。构建覆盖 2,516 个字符候选，其中高码位的 676 个字符使用游戏资源中已有的低码位映射方式。字形、坐标、原图像素与资源目录均做回读检查。
 - Steam Build 7828788 已同步 19 份英文槽语言表及 `Res/font.lmp`。20 个资源逐项验证安装文件和原件备份的 SHA-256。原件备份位于 `Analysis/original-steam-7828788/`，安装报告为 `Analysis/local-vat-install-v2.json`。
 - Steam Build 7828788 已安装图片测试载荷 `Res/iidiskman.lmp`。替换该容器的 6 个 TEX 成员，保留原调色板和未改区域的像素索引。安装 SHA-256 为 `b54cf31f197fd9efd67bacdeed372737d6f2e1151a223a927d73e57553dd6312`。原件位于 `Analysis/original-steam-7828788/Res/iidiskman.lmp`，实机显示待用户测试。
-- 同一版本已安装 `Res/Loading.lmp` 的 4 个中文贴图，其中 3 张开场版权画面使用《新冰城传说》。安装 SHA-256 为 `b368e55d9d852451f7d8af034d43cdefc7ac09cc93951af51d1b9dadb51cbd75`，原件位于 `Analysis/original-steam-7828788/Res/Loading.lmp`。
+- 同一版本已安装 `Res/Loading.lmp` 的 4 个中文贴图，其中 3 张开场版权画面使用《新冰城传奇》。安装 SHA-256 为 `27e57d6e1f74f74735fac5a4ad824729e51485b57a2fc0ee3e80ceb2957e59fb`，原件位于 `Analysis/original-steam-7828788/Res/Loading.lmp`。
 - 改名涉及 4 条常规译文和 5 条图片译文。已回读核对 `Glob` 和 `TM` 语言表及 3 张开场贴图，并校验本机安装文件的 SHA-256。安装报告为 `Analysis/local-title-install.json`。
+- 正式名称更正为《新冰城传奇》后，4 条常规译文和 5 条图片译文重新导出。已核对 3 张开场贴图，更新两份语言表和 `Res/Loading.lmp`，本机和候选载荷的 22 个资源校验一致。记录见 `Analysis/local-title-correction-install.json`。
 - 字库根据 Noto Serif SC 的字形上边距恢复裁剪后的垂直偏移，修正“一”和中文标点的位置。依据 REA 6.4.0 和 Ghidra 12.1.4 对 PC 排版函数 `0x6610d0` 的检查，引擎在空格字形处按段计算换行，字幕调用的宽度参数为 560。
 - `build_vat_patch.py` 逐次构建都按三套字库的最大字宽检查所有常规译文。连续中文按 384 排版单位预留余量，优先在标点处分段，保留格式符和 URL。19 份语言表中共 2,487 条增加了可换行点，包括 Ho 和 TM 的酒馆歌词。正式 CSV 保留原译文。构建会回读全量语言表，遇到仍无法分段的超宽中文时停止，并输出 `layout-report.json`。旧版 Mac 帮助中的长 URL 保留完整，单独列入报告。
 - Steam Build 7828788 已同步全量排版修订，安装清单及 22 个文件逐项校验通过。本机报告为 `Analysis/local-wrap-install.json`。字幕边距、换行行数、动态 UI 和歌曲时间轴仍须游戏内核对。
@@ -83,8 +84,9 @@
 
 - v1.0 `新冰城传说_子非鱼汉化1.0.zip` 支持 Windows Steam Build 7828788，使用英语语言槽及原游戏启动入口。
 - 2026-11-30 已发布 v1.0。ZIP 完整性、隔离安装与升级、卸载以及公开下载的 SHA-256 均已校验。[v1.0 发布页](https://github.com/zfyu222/the-bards-tale/releases/tag/v1.0)
+- 正式中文名为《新冰城传奇》。v1.0 附件保留初版内容，更名后的游戏载荷为 v1.1 候选。
 - 载荷包括 19 份 VAT 语言表、3 个 LMP 文件，共 22 个资源。安装配置和载荷清单位于 `Dispatch/`。
-- 发布封面根据 Steam 官方主图制作。[封面](Dispatch/Artwork/title.jpg) · [封面来源](Dispatch/Artwork/source.md)
+- 发布封面根据 Steam 官方主图制作，已按正式名称更正。[封面](Dispatch/Artwork/title-corrected.png) · [封面来源](Dispatch/Artwork/source.md)
 - [项目 Releases](https://github.com/zfyu222/the-bards-tale/releases/) · [问题反馈](https://github.com/zfyu222/the-bards-tale/issues)
 
 ### 开发与重建
