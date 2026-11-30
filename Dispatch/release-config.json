@@ -1,6 +1,6 @@
 {
   "game_name": "新冰城传奇",
-  "version": "1.1",
+  "version": "1.0",
   "chinese_name": "新冰城传奇",
   "english_name": "The Bard's Tale ARPG: Remastered and Resnarkled",
   "title": "[子非鱼Ai汉化]《新冰城传奇》/《The Bard's Tale ARPG: Remastered and Resnarkled》",
@@ -17,8 +17,8 @@
   "uninstall": "双击‘卸载汉化.cmd’。",
   "feedback_url": null,
   "feedback_name": "《新冰城传奇》问题反馈",
-  "changes": "更正游戏中文名及开场贴图为《新冰城传奇》。",
-  "release_date": "待定",
+  "changes": "首次发布。已更正游戏中文名及开场贴图。",
+  "release_date": "2026-11-30",
   "launch_mode": "original_exe",
   "feedback_mode": "github_issues",
   "issues_url": "https://github.com/zfyu222/the-bards-tale/issues",
