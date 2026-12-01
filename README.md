@@ -89,6 +89,12 @@
 - 发布封面根据 Steam 官方主图制作，已按正式名称更正。[封面](Dispatch/Artwork/title-corrected.jpg) · [封面来源](Dispatch/Artwork/source.md)
 - [项目 Releases](https://github.com/zfyu222/the-bards-tale/releases/) · [问题反馈](https://github.com/zfyu222/the-bards-tale/issues)
 
+### Steam 和 GOG 通用包
+
+- v1.0 通用包位于 `Dispatch/Steam-GOG/`。同一安装脚本按原版 EXE 的 SHA-256 选择 Steam Windows Build 7828788 或 GOG Windows 2.2.b（67699），两个版本均使用英语语言槽。两版共用 18 个汉化资源，GOG 使用独立构建的字库和 `Glob`、`Ho`、`TM` 语言表。
+- 2026-12-01 使用 innoextract 1.9 从本地 GOG 离线安装包解出原版文件，核对了 22 个载荷目标。隔离回放覆盖 Steam 旧包升级、GOG 首装、双版重复安装和卸载，以及 GOG 原件哈希不匹配时的拒绝行为。本机 Steam 资源已核验，GOG 测试目录 `Analysis/gog-2.2b-67699` 已应用补丁。GOG 游戏画面待实测。程序报告位于 `Analysis/dual-patch-report.json`。
+- 重建时，先用下方 VAT 命令的 `--originals` 指定未汉化的 GOG 2.2.b 根目录，并用 `--out` 指定独立目录保存 GOG 构建。随后运行 `python build_dual_patch.py <Steam补丁ZIP> <GOG原版根目录> <GOG构建目录> installer/player_installer.ps1 <输出ZIP>`。[构建入口](build_dual_patch.py) · [随包安装器源码](installer/player_installer.ps1)
+
 ### 开发与重建
 
 - [常规译文](the-bards-tale_text_translated.csv)、[资源映射](the-bards-tale_text.mapping.json)、[提取入口](extract_lang.py)和[文本回填入口](build_vat_patch.py)。
